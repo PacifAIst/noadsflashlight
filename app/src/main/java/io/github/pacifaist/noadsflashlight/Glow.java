@@ -68,6 +68,7 @@ final class Glow extends Dialog implements View.OnClickListener, SeekBar.OnSeekB
         boolean lit = light.lit() || light.mode() == Light.SCREEN;
         int color = lit ? TINTS[tint] : Color.BLACK;
         pane.setBackgroundColor(color);
+        getWindow().getDecorView().setBackgroundColor(color); // next to the notch as well
         // The strip with the navigation keys shines too. Hiding it would make Android interrupt with
         // a lecture about full screen, and this app is against interruptions.
         if (Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), color, lit);

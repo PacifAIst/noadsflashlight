@@ -99,10 +99,62 @@ def sheet(lang, n, screen, target):
     save(out, w, h, target)
 
 
+def hero(target):
+    """The banner of the README. The flashlight switches itself on; people who prefer no motion see it lit."""
+    w, h = 1280, 460
+    m, lens, wide = h / 2, 214, 92
+    beam = "M%g,%gL%g,0H%dV%dH%gL%g,%gz" % (lens, m - wide, lens + m - wide, w, h, lens + m - wide, lens, m + wide)
+    head = lens - 14
+    torch = "M%g,%gV%gL%g,%gH0V%gH%gz" % (head, m - wide, m + wide, head - 66, m + 50, m - 50, head - 66)
+    lines, left, room = ["NO ADS", "FLASHLIGHT", "LINTERNA SIN ANUNCIOS"], 372, w - 372 - 52
+    caps = [room / width(t) * CAP for t in lines]
+    gap = 26
+    shrink = min(1, (h * .82 - gap * 2) / sum(caps))
+    y, letters = m - (sum(caps) * shrink + gap * 2) / 2, ""
+    for t, cap in zip(lines, caps):
+        letters += word(t, left + room * shrink / 2 + room * (1 - shrink) / 2, y, cap * shrink)
+        y += cap * shrink + gap
+    icon.write(target, '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" role="img" aria-label="NO ADS FLASHLIGHT - LINTERNA SIN ANUNCIOS">'
+               '<style>.b{fill:%s;animation:b 11s step-end infinite}.w{fill:%s;animation:w 11s step-end infinite}'
+               '.s{fill:%s;animation:s 11s step-end infinite;transform:translateX(16px)}'
+               '@keyframes b{0%%{fill:#2F2138}11%%{fill:%s}}@keyframes w{0%%{fill:%s}11%%{fill:%s}}'
+               '@keyframes s{0%%{transform:none}11%%{transform:translateX(16px)}}'
+               '@media(prefers-reduced-motion:reduce){.b,.w,.s{animation:none}}</style>'
+               '<path fill="%s" d="M0,0H%dV%dH0z"/><path class="b" d="%s"/><path fill="%s" d="%s"/>'
+               '<path class="s" d="M36,%gh40v34h-40z"/><path class="w" d="%s"/></svg>\n'
+               % (w, h, GOLD, PLUM, PLUM, GOLD, PALE, PLUM, PAPER, w, h, beam, PINK, torch, m - 17, letters))
+
+
+def button(label, small, color, target):
+    """A button cut out of paper, for the README."""
+    cap, pad, h = 24, 34, 84
+    w = max(width(label) * cap / CAP, width(small) * 11 / CAP) + pad * 2
+    icon.write(target, '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %g %g" width="%g" height="%g" role="img" aria-label="%s">'
+               '<path fill="%s" d="M3,6L%g,0L%g,%gL0,%gz"/><path fill="%s" d="%s%s"/></svg>\n'
+               % (w, h, w, h, label, color, w, w - 5, h - 3, h, PLUM, word(label, w / 2, 18, cap), word(small, w / 2, 54, 11)))
+
+
+def strip(pictures, target, back, w=1600, gap=36):
+    """Several screens side by side."""
+    each = (w - gap * (len(pictures) + 1)) / len(pictures)
+    h = max(size(p)[1] * each / size(p)[0] for p in pictures) + gap * 2
+    out = '<path fill="%s" d="M0,0H%gV%gH0z"/>' % (back, w, h)
+    for i, p in enumerate(pictures):
+        out += picture(p, gap + i * (each + gap), gap, each, 22, 7, PLUM if back != PLUM else "#4A3654")
+    save(out, w, h, target)
+
+
 def main():
     screens, out = sys.argv[1:]
     banner(1024, 500, os.path.join(out, "feature-1024x500.png"))
-    banner(1280, 640, os.path.join(out, "social-1280x640.png"))
+    banner(1280, 640, os.path.join(icon.HERE, "social-1280x640.png"))
+    hero(os.path.join(icon.HERE, "hero.svg"))
+    with open(os.path.join(icon.HERE, "..", "version.properties")) as f:
+        version = f.read().split("versionName=")[1].split()[0]
+    button("DOWNLOAD THE APK", "%s · ANDROID 2.3 AND NEWER" % version, GOLD, os.path.join(icon.HERE, "download.svg"))
+    button("DESCARGAR EL APK", "%s · ANDROID 2.3 O POSTERIOR" % version, GOLD, os.path.join(icon.HERE, "descargar.svg"))
+    button("DONATE", "KEEP IT FREE", PINK, os.path.join(icon.HERE, "donate.svg"))
+    button("DONAR", "QUE SIGA GRATIS", PINK, os.path.join(icon.HERE, "donar.svg"))
     for name, source in (("icon-512", "icon-512"), ("icon-512-no-text", "icon-plain")):
         subprocess.run(["rsvg-convert", "-w", "512", "-h", "512", os.path.join(icon.HERE, source + ".svg"),
                         "-o", os.path.join(out, name + ".png")], check=True)
@@ -111,6 +163,9 @@ def main():
             screen = os.path.join(screens, "%s-%d.png" % (lang, n + 1))
             if os.path.exists(screen):
                 sheet(lang, n, screen, os.path.join(out, lang, "%d.png" % (n + 1)))
+        row = [os.path.join(screens, "%s-%d.png" % (lang, n)) for n in (1, 4, 5, 6, 7)]
+        if all(map(os.path.exists, row)):
+            strip(row, os.path.join(icon.HERE, "screens-%s.png" % lang), GOLD)
 
 
 if __name__ == "__main__":

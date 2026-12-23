@@ -1,0 +1,139 @@
+name: release
+
+# To publish a version: raise it in version.properties, write a few lines in CHANGELOG.md, and then
+#
+#     git tag v1.0.1 && git push origin v1.0.1
+#
+# With the secrets KEYSTORE_BASE64, STORE_PASS and KEY_ALIAS in place, this signs the app, tries it on
+# the oldest and the newest Android there is an emulator for, and publishes it.
+#
+# Without them, sign at home: run this by hand, take the files from the "unsigned" branch, sign them,
+# leave them in the "signed" branch and push the tag. They are published only if they hold exactly
+# what this source builds.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Platform 36
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-36' 'build-tools;36.0.0' > /dev/null
+      - name: Build
+        env:
+          STORE_PASS: ${{ secrets.STORE_PASS }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+            export KEYSTORE="$RUNNER_TEMP/release.jks"
+          fi
+          ./build.sh
+      - name: Leave the unsigned files in their branch
+        if: github.ref_type != 'tag'
+        run: |
+          mkdir unsigned && cd unsigned
+          cp ../out/work/github/aligned.apk github.apk
+          cp ../out/work/play/aligned.apk play.apk
+          cp ../out/work/play/unsigned.aab play.aab
+          sha256sum * | tee sha256.txt
+          git init -q -b unsigned
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "Unsigned build of ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" unsigned
+      - name: Take the files signed at home
+        if: github.ref_type == 'tag' && env.KEYSTORE_BASE64 == ''
+        run: |
+          git fetch -q --depth 1 origin signed
+          mkdir signed
+          git archive FETCH_HEAD | tar x -C signed
+          for f in signed/*.apk; do
+            python3 tools/same.py "out/$(basename "$f")" "$f"
+            cp "$f" out/
+          done
+      - name: The right version and the right key
+        if: github.ref_type == 'tag'
+        run: |
+          V=$(sed -n 's/^versionName=//p' version.properties)
+          test "v$V" = "$GITHUB_REF_NAME"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "out/noadsflashlight-$V.apk" | tee certificate.txt
+          grep -q "$(cat tools/certificate.sha256)" certificate.txt
+          mkdir release && cp "out/noadsflashlight-$V.apk" release/
+      - if: github.ref_type == 'tag'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release
+          path: release
+
+  try:
+    needs: build
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      matrix:
+        include:
+          - { api: 16, target: default, arch: x86 }
+          - { api: 36, target: google_apis, arch: x86_64 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: release
+          path: release
+      - name: Let the emulator use KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: ${{ matrix.arch }}
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front none
+          disable-animations: true
+          script: python3 tools/try.py release/*.apk shots
+
+  publish:
+    needs: try
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: release
+          path: release
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=${GITHUB_REF_NAME#v}
+          {
+            awk -v v="## $V " 'index($0, "## ") == 1 { on = index($0, v) == 1; next } on' CHANGELOG.md
+            echo
+            echo '```'
+            echo "SHA-256 of the file:"
+            (cd release && sha256sum *.apk)
+            echo "SHA-256 of the signing certificate:"
+            cat tools/certificate.sha256
+            echo '```'
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" release/*.apk --title "NO ADS FLASHLIGHT $V" --notes-file notes.md

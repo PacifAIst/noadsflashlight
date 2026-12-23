@@ -79,7 +79,8 @@ for EDITION in github play; do
     # The bundle for Google Play.
     if [ $EDITION = play ]; then
         link --proto-format -o $W/proto.apk
-        python3 tools/bundle.py $W/proto.apk $W/dex/classes.dex $OUT.aab
+        python3 tools/bundle.py $W/proto.apk $W/dex/classes.dex $W/unsigned.aab
+        cp $W/unsigned.aab $OUT.aab
         "${JDK}jarsigner" -keystore "$KEYSTORE" -storepass:env STORE_PASS -sigalg SHA256withRSA -digestalg SHA-256 \
             $OUT.aab "$KEY_ALIAS" > /dev/null
     fi

@@ -95,6 +95,37 @@ if SDK >= 17:
     time.sleep(2)
 tap("Light or dark theme")
 
+if led:
+    # What a widget does: it wakes the service up with the app closed. (Only root may play launcher.)
+    adb("root", ok=False)
+    adb("wait-for-device")
+    time.sleep(2)
+    shell("am force-stop " + APP)
+    start_service = "am start-foreground-service" if SDK >= 26 else "am startservice"
+    for expected in (True, False):
+        shell("%s -n %s/.LightService --ei button 1" % (start_service, APP), ok=False)
+        time.sleep(2.5)
+        say("  from a widget:", "on" if shining() else "off")
+        if shining() != expected:
+            problems.append("a widget tap should have switched the light " + ("on" if expected else "off"))
+    # The SOS tile, for real.
+    if SDK >= 26:
+        tile = "%s/%s.SosTile" % (APP, APP)
+        shell("cmd statusbar add-tile " + tile, ok=False)
+        shell("cmd statusbar expand-settings", ok=False)
+        time.sleep(3)
+        shot("9-tile")
+        for expected in (True, False):
+            shell("cmd statusbar click-tile " + tile, ok=False)
+            time.sleep(3)
+            say("  from the tile:", "on" if shining() else "off")
+            if shining() != expected:
+                problems.append("the tile should have switched SOS " + ("on" if expected else "off"))
+        shell("cmd statusbar collapse", ok=False)
+        shell("cmd statusbar remove-tile " + tile, ok=False)
+    shell("am start -W -n %s/.Main" % APP)
+    time.sleep(2)
+
 say("Five hundred random events")
 shell("monkey -p %s --throttle 40 --pct-syskeys 0 --ignore-security-exceptions 500" % APP, ok=False, timeout=300)
 time.sleep(2)
