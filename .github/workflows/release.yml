@@ -4,6 +4,8 @@ name: release
 #
 #     git tag v1.0.1 && git push origin v1.0.1
 #
+# or press "Publish release" on the website with that same new tag. The app gets attached to it later.
+#
 # With the secrets KEYSTORE_BASE64, STORE_PASS and KEY_ALIAS in place, this signs the app, tries it on
 # the oldest and the newest Android there is an emulator for, and publishes it.
 #
@@ -136,4 +138,9 @@ jobs:
             cat tools/certificate.sha256
             echo '```'
           } > notes.md
-          gh release create "$GITHUB_REF_NAME" release/*.apk --title "NO ADS FLASHLIGHT $V" --notes-file notes.md
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release edit "$GITHUB_REF_NAME" --title "NO ADS FLASHLIGHT $V" --notes-file notes.md
+            gh release upload "$GITHUB_REF_NAME" release/*.apk --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" release/*.apk --title "NO ADS FLASHLIGHT $V" --notes-file notes.md
+          fi
