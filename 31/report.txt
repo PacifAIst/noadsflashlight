@@ -1,0 +1,28 @@
+Android 12 API 31
+Success
+Starting: Intent { cmp=io.github.pacifaist.noadsflashlight/.Main }
+Status: ok
+LaunchState: COLD
+Activity: io.github.pacifaist.noadsflashlight/.Main
+TotalTime: 1096
+WaitTime: 1099
+Complete
+
+  tap Flashlight at 160 379
+  LED: True
+  12-23 07:02:53 : Torch for camera id 1 turned on for client PID 1831
+  tap Flashlight, on at 160 379
+  tap SOS at 59 519
+  tap STROBE at 159 519
+  tap Flashlight, on at 160 379
+  tap SCREEN at 259 519
+  tap Light or dark theme at 29 50
+  background: (255, 255, 255)
+  tap About this protest at 73 50
+  tap Light or dark theme at 29 50
+  from a widget: on
+  from a widget: off
+  from the tile: on
+  from the tile: off
+Five hundred random events
+No problems.

@@ -1,0 +1,20 @@
+Android 5.0.2 API 21
+Success
+Starting: Intent { cmp=io.github.pacifaist.noadsflashlight/.Main }
+Status: ok
+Activity: io.github.pacifaist.noadsflashlight/.Main
+ThisTime: 592
+TotalTime: 592
+WaitTime: 596
+Complete
+
+  tap Flashlight at 160 379
+  LED: False
+  no LED here, so the screen is the lamp
+  tap SCREEN at 259 520
+  tap Light or dark theme at 29 51
+  background: (255, 255, 255)
+  tap About this protest at 73 51
+  tap Light or dark theme at 29 51
+Five hundred random events
+No problems.

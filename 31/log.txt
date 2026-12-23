@@ -1,0 +1,144 @@
+12-23 07:02:45.521   540   604 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/base.apk pkg=io.github.pacifaist.noadsflashlight isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/oat classLoaderContext=PCL[]{}
+12-23 07:02:45.522   460   477 V installd: DexInv: --- BEGIN '/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/base.apk' ---
+12-23 07:02:45.522   460   477 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/oat/x86_64/base.odex
+12-23 07:02:45.576  1746  1746 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-23 07:02:45.576  1746  1746 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-23 07:02:45.697   460   477 V installd: DexInv: --- END '/data/app/~~8qtX1UuM_pURg-3S1cPn1g==/io.github.pacifaist.noadsflashlight-63daURJmQcrYnpCgEh-wDg==/base.apk' (success) ---
+12-23 07:02:45.702   540   604 V BackupManagerService: [UserID:0] restoreAtInstall pkg=io.github.pacifaist.noadsflashlight token=1 restoreSet=0
+12-23 07:02:45.745  1302  1302 I MediaProvider: Invalidating LocalCallingIdentity cache for package io.github.pacifaist.noadsflashlight. Reason: package android.intent.action.PACKAGE_ADDED
+12-23 07:02:45.748   747   747 D MediaPlayerList: Name of package changed: io.github.pacifaist.noadsflashlight
+12-23 07:02:45.815   540   807 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-23 07:02:45.816   540   583 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-23 07:02:45.836   540  1717 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:02:45.857   540   584 I ActivityManager: Start proc 1831:io.github.pacifaist.noadsflashlight/u0a105 for pre-top-activity {io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main}
+12-23 07:02:45.862  1831  1831 W noadsflashligh: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 07:02:45.887  1831  1831 V GraphicsEnvironment: ANGLE Developer option for 'io.github.pacifaist.noadsflashlight' set to: 'default'
+12-23 07:02:45.939   761   814 D StartingSurfaceDrawer: addSplashScreen io.github.pacifaist.noadsflashlight theme=7f070000 task=13 suggestType=3
+12-23 07:02:46.338   947   947 D ImsResolver: maybeAddedImsService, packageName: io.github.pacifaist.noadsflashlight
+12-23 07:02:46.937   540   572 I ActivityTaskManager: Displayed io.github.pacifaist.noadsflashlight/.Main: +1s96ms
+12-23 07:02:46.947   540   569 W InputManager-JNI: Input channel object 'b1ed525 Splash Screen io.github.pacifaist.noadsflashlight (client)' was disposed without first being removed with the input manager!
+12-23 07:02:51.176  2253  2253 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:51.178  2253  2253 I AndroidRuntime: Using default boot image
+12-23 07:02:51.178  2253  2253 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:02:51.249  2253  2253 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:52.265  2253  2253 D AndroidRuntime: Shutting down VM
+12-23 07:02:53.332   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:02:53.333   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:02:53.333   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:02:56.786   540   618 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:02:58.342  2321  2321 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:58.344  2321  2321 I AndroidRuntime: Using default boot image
+12-23 07:02:58.344  2321  2321 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:02:58.396  2321  2321 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:59.407  2321  2321 D AndroidRuntime: Shutting down VM
+12-23 07:03:00.249   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:01.799  2352  2352 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:01.801  2352  2352 I AndroidRuntime: Using default boot image
+12-23 07:03:01.801  2352  2352 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:01.855  2352  2352 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:02.865  2352  2352 D AndroidRuntime: Shutting down VM
+12-23 07:03:03.933   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:03.934   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:03.934   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:06.885  2387  2387 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:06.887  2387  2387 I AndroidRuntime: Using default boot image
+12-23 07:03:06.887  2387  2387 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:06.947  2387  2387 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:07.957  2387  2387 D AndroidRuntime: Shutting down VM
+12-23 07:03:08.994   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:08.995   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:08.997   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:10.436  2422  2422 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:10.438  2422  2422 I AndroidRuntime: Using default boot image
+12-23 07:03:10.438  2422  2422 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:10.495  2422  2422 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:11.503  2422  2422 D AndroidRuntime: Shutting down VM
+12-23 07:03:12.345   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:13.888  2449  2449 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:13.890  2449  2449 I AndroidRuntime: Using default boot image
+12-23 07:03:13.890  2449  2449 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:13.940  2449  2449 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:14.949  2449  2449 D AndroidRuntime: Shutting down VM
+12-23 07:03:17.450   540   967 W InputManager-JNI: Input channel object 'b655853 io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:18.505  2492  2492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:18.506  2492  2492 I AndroidRuntime: Using default boot image
+12-23 07:03:18.506  2492  2492 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:18.557  2492  2492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:19.567  2492  2492 D AndroidRuntime: Shutting down VM
+12-23 07:03:22.224  2535  2535 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:22.226  2535  2535 I AndroidRuntime: Using default boot image
+12-23 07:03:22.226  2535  2535 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:22.281  2535  2535 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:23.291  2535  2535 D AndroidRuntime: Shutting down VM
+12-23 07:03:25.768   540  1258 W InputManager-JNI: Input channel object 'd8b6426 io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:31.963  2595  2595 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:31.965  2595  2595 I AndroidRuntime: Using default boot image
+12-23 07:03:31.965  2595  2595 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:32.013  2595  2595 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:33.023  2595  2595 D AndroidRuntime: Shutting down VM
+12-23 07:03:38.478   540  1258 I ActivityManager: Force stopping io.github.pacifaist.noadsflashlight appid=10105 user=0: from pid 2636
+12-23 07:03:38.479   540  1258 I ActivityManager: Killing 1831:io.github.pacifaist.noadsflashlight/u0a105 (adj 0): stop io.github.pacifaist.noadsflashlight due to from pid 2636
+12-23 07:03:38.479   540  1258 W ActivityTaskManager: Force removing ActivityRecord{22ff21d u0 io.github.pacifaist.noadsflashlight/.Main t13 f}}: app died, no saved state
+12-23 07:03:38.480   540  1258 W InputManager-JNI: Input channel object '12ea35f io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:38.497   540   967 V ActivityManager: Got obituary of 1831:io.github.pacifaist.noadsflashlight
+12-23 07:03:38.526   540   618 I ActivityManager: Background started FGS: Allowed [callingPackage: com.android.shell; callingUid: 0; uidState: NONE; intent: Intent { cmp=io.github.pacifaist.noadsflashlight/.LightService (has extras) }; code:SYSTEM_UID; tempAllowListReason:<null>; targetSdkVersion:36; callerTargetSdkVersion:-1; startForegroundCount:0; bindFromPackage:null]
+12-23 07:03:38.534   540   584 I ActivityManager: Start proc 2645:io.github.pacifaist.noadsflashlight/u0a105 for service {io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.LightService}
+12-23 07:03:38.537  2645  2645 W noadsflashligh: Unexpected CPU variant for X86 using defaults: x86_64
+12-23 07:03:38.552  2645  2645 V GraphicsEnvironment: ANGLE Developer option for 'io.github.pacifaist.noadsflashlight' set to: 'default'
+12-23 07:03:38.765   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:38.765   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:38.766   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:38.766   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:38.766   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:38.766   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:41.069   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:41.265   540   540 I NotificationService: Cannot find enqueued record for key: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:43.594   761   761 D QSTileHost: Creating tile: custom(io.github.pacifaist.noadsflashlight/.SosTile)
+12-23 07:03:46.831   540  1258 I ActivityManager: Background started FGS: Allowed [callingPackage: io.github.pacifaist.noadsflashlight; callingUid: 10105; uidState: CEM ; intent: Intent { cmp=io.github.pacifaist.noadsflashlight/.LightService }; code:ACTIVITY_STARTER; tempAllowListReason:<fg-service-launch,reasonCode:SERVICE_LAUNCH,duration:10000,callingUid:0>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null]
+12-23 07:03:47.059   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:47.061   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:47.061   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:49.866   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:52.897   540   570 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0
+12-23 07:03:52.953   761   814 D StartingSurfaceDrawer: addSplashScreen io.github.pacifaist.noadsflashlight theme=7f070000 task=14 suggestType=1
+12-23 07:03:52.959   761   761 D QSTileHost: Destroying tile: custom(io.github.pacifaist.noadsflashlight/.SosTile)
+12-23 07:03:53.526   540   572 I ActivityTaskManager: Displayed io.github.pacifaist.noadsflashlight/.Main: +627ms
+12-23 07:03:53.543   540  1461 W InputManager-JNI: Input channel object '838ce85 Splash Screen io.github.pacifaist.noadsflashlight (client)' was disposed without first being removed with the input manager!
+12-23 07:03:55.571  2744  2744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-23 07:03:55.573  2744  2744 I AndroidRuntime: Using default boot image
+12-23 07:03:55.573  2744  2744 I AndroidRuntime: Leaving lock profiling enabled
+12-23 07:03:55.624  2744  2744 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-23 07:03:55.624  2744  2744 W Monkey  : args: [-p, io.github.pacifaist.noadsflashlight, --throttle, 40, --pct-syskeys, 0, --ignore-security-exceptions, 500]
+12-23 07:03:55.624  2744  2744 W Monkey  :  arg: "io.github.pacifaist.noadsflashlight"
+12-23 07:03:55.625  2744  2744 W Monkey  : data="io.github.pacifaist.noadsflashlight"
+12-23 07:03:55.633   540  1461 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0
+12-23 07:03:56.208   540   618 W InputManager-JNI: Input channel object '5cad48d io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:56.218   540   643 I InputDispatcher: Could not find connection for 5cad48d io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main
+12-23 07:03:56.218   540   643 W InputDispatcher: 5cad48d io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main will not receive the new gesture at 96694000000
+12-23 07:03:56.493   540   618 D MediaSessionService: dispatchVolumeKeyEvent, pkg=io.github.pacifaist.noadsflashlight, opPkg=io.github.pacifaist.noadsflashlight, pid=2645, uid=10105, asSystem=true, event=KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_VOLUME_UP, scanCode=0, metaState=0, flags=0x8, repeatCount=0, eventTime=96818, downTime=96818, deviceId=-1, source=0x101, displayId=-1 }, stream=-2147483648, musicOnly=false
+12-23 07:03:56.494   540  1514 D MediaSessionService: dispatchVolumeKeyEvent, pkg=io.github.pacifaist.noadsflashlight, opPkg=io.github.pacifaist.noadsflashlight, pid=2645, uid=10105, asSystem=true, event=KeyEvent { action=ACTION_UP, keyCode=KEYCODE_VOLUME_UP, scanCode=0, metaState=0, flags=0x8, repeatCount=0, eventTime=96969, downTime=96969, deviceId=-1, source=0x101, displayId=-1 }, stream=-2147483648, musicOnly=false
+12-23 07:03:56.680   540   643 W InputDispatcher: Waiting because no window has focus but ActivityRecord{400cd1e u0 io.github.pacifaist.noadsflashlight/.Main t14} may eventually add a window when it finishes starting up. Will wait for 5000ms
+12-23 07:03:57.016   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:57.016   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:57.016   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:57.593   540   886 I ActivityTaskManager: START u0 {cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 10105
+12-23 07:03:57.594   540   886 W ActivityTaskManager: startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { cmp=io.github.pacifaist.noadsflashlight/.Main }
+12-23 07:03:57.646   540   886 I ActivityTaskManager: START u0 {cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 10105
+12-23 07:03:57.646   540   886 W ActivityTaskManager: startActivity called from non-Activity context; forcing Intent.FLAG_ACTIVITY_NEW_TASK for: Intent { cmp=io.github.pacifaist.noadsflashlight/.Main }
+12-23 07:03:57.709   540   618 W InputManager-JNI: Input channel object 'df0c1ee AtchDlg:io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:57.891   540  2123 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0
+12-23 07:03:58.445   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:58.526   540   540 I NotificationService: Cannot find enqueued record for key: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:58.740   540   570 W InputManager-JNI: Input channel object '5450c61 AtchDlg:io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:03:59.123   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:59.124   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:03:59.124   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:03:59.518   540   643 W InputDispatcher: Waiting because no window has focus but ActivityRecord{400cd1e u0 io.github.pacifaist.noadsflashlight/.Main t14} may eventually add a window when it finishes starting up. Will wait for 5000ms
+12-23 07:03:59.832   540  1514 W InputManager-JNI: Input channel object 'dd4c172 io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:04:00.313   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:04:00.829   761   761 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:04:00.829   761   761 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:04:00.829   761   864 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.github.pacifaist.noadsflashlight
+12-23 07:04:00.996   540   540 I NotificationService: Cannot find enqueued record for key: 0|io.github.pacifaist.noadsflashlight|1|null|10105
+12-23 07:04:01.064   540  1258 W InputManager-JNI: Input channel object 'f7ba0a0 AtchDlg:io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main (client)' was disposed without first being removed with the input manager!
+12-23 07:04:01.278  2744  2744 I AndroidRuntime: VM exiting with result code 0.

@@ -1,0 +1,71 @@
+12-23 07:02:24.984  2229  2229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:25.412  2229  2229 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:25.427  2229  2229 D AndroidRuntime: Shutting down VM
+12-23 07:02:31.833  1630  1661 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/vmdl1238929478.tmp/base.apk pkg=io.github.pacifaist.noadsflashlight isa=x86 dexoptFlags=boot_complete,public target-filter=quicken oatDir=/data/app/vmdl1238929478.tmp/oat sharedLibraries=null
+12-23 07:02:31.911  1630  1948 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.svox.pico/.VoiceDataInstallerReceiver
+12-23 07:02:31.916  1893  1893 D ImsResolver: maybeAddedImsService, packageName: io.github.pacifaist.noadsflashlight
+12-23 07:02:31.953  1630  1948 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:02:31.975  1630  1808 I ActivityManager: Start proc 2861:io.github.pacifaist.noadsflashlight/u0a65 for activity io.github.pacifaist.noadsflashlight/.Main
+12-23 07:02:32.344  1630  1655 I ActivityManager: Displayed io.github.pacifaist.noadsflashlight/.Main: +379ms
+12-23 07:02:35.460  2897  2897 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:35.498  2897  2897 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:35.504  2897  2897 D AndroidRuntime: Shutting down VM
+12-23 07:02:36.720  2921  2921 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:36.865  2921  2921 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:37.879  2921  2921 D AndroidRuntime: Shutting down VM
+12-23 07:02:38.015  2938  2938 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:38.056  2938  2938 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:38.059  2938  2938 D AndroidRuntime: Shutting down VM
+12-23 07:02:38.061  2938  2947 I AndroidRuntime: NOTE: attach of thread 'Binder:2938_2' failed
+12-23 07:02:38.094  1412  1412 D SurfaceFlinger: duplicate layer name: changing io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main to io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main#1
+12-23 07:02:39.811  2960  2960 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:39.848  2960  2960 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:39.853  2960  2960 D AndroidRuntime: Shutting down VM
+12-23 07:02:40.987  2972  2972 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:41.029  2972  2972 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:42.042  2972  2972 D AndroidRuntime: Shutting down VM
+12-23 07:02:42.173  2989  2989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:42.211  2989  2989 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:42.213  2989  2989 D AndroidRuntime: Shutting down VM
+12-23 07:02:42.239  1412  1412 D SurfaceFlinger: duplicate layer name: changing io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main to io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main#1
+12-23 07:02:43.920  3008  3008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:43.958  3008  3008 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:43.964  3008  3008 D AndroidRuntime: Shutting down VM
+12-23 07:02:47.933  3028  3028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:47.974  3028  3028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:48.986  3028  3028 D AndroidRuntime: Shutting down VM
+12-23 07:02:49.118  3041  3041 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:49.155  3041  3041 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:49.157  3041  3041 D AndroidRuntime: Shutting down VM
+12-23 07:02:50.993  3074  3074 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:51.051  3074  3074 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:02:52.068  3074  3074 D AndroidRuntime: Shutting down VM
+12-23 07:02:52.203  3164  3164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:52.242  3164  3164 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:52.245  3164  3164 D AndroidRuntime: Shutting down VM
+12-23 07:02:52.281  1412  1412 D SurfaceFlinger: duplicate layer name: changing io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main to io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main#1
+12-23 07:02:53.964  3183  3183 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:02:54.015  3183  3183 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:02:54.023  3183  3183 D AndroidRuntime: Shutting down VM
+12-23 07:03:00.265  3216  3216 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:00.308  3216  3216 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-23 07:03:01.321  3216  3216 D AndroidRuntime: Shutting down VM
+12-23 07:03:01.452  3230  3230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:01.489  3230  3230 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-23 07:03:01.491  3230  3230 D AndroidRuntime: Shutting down VM
+12-23 07:03:03.116  3241  3241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 07:03:03.154  3241  3241 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-23 07:03:03.155  3241  3241 W Monkey  : args: [-p, io.github.pacifaist.noadsflashlight, --throttle, 40, --pct-syskeys, 0, --ignore-security-exceptions, 500]
+12-23 07:03:03.155  3241  3241 W Monkey  :  arg: "io.github.pacifaist.noadsflashlight"
+12-23 07:03:03.157  3241  3241 W Monkey  : data="io.github.pacifaist.noadsflashlight"
+12-23 07:03:03.168  1630  1808 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:03.888  1412  1412 D SurfaceFlinger: duplicate layer name: changing io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main to io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main#1
+12-23 07:03:03.896  2861  2861 I chatty  : uid=10065(u0_a65) io.github.pacifaist.noadsflashlight identical 7 lines
+12-23 07:03:04.980  1630  2224 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:05.151  1630  1808 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:05.720  1630  1848 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:06.056  1630  2224 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:06.144  1630  1808 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:06.352  1630  2224 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:08.168  1630  1808 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-23 07:03:08.365  3241  3241 I AndroidRuntime: VM exiting with result code 0.
