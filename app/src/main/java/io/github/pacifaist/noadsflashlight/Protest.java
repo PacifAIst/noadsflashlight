@@ -25,7 +25,7 @@ final class Protest extends Dialog implements View.OnClickListener {
         card = new Card(c, ink);
         setContentView(card);
         if (android.os.Build.VERSION.SDK_INT >= 30) Compat.V30.stepAside(card);
-        if (android.os.Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), ink);
+        if (android.os.Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), ink.paper, ink == Ink.LIGHT);
     }
 
     @Override public void onClick(View v) {

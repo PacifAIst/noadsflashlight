@@ -42,12 +42,7 @@ final class Glow extends Dialog implements View.OnClickListener, SeekBar.OnSeekB
         Window w = getWindow();
         w.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         if (Build.VERSION.SDK_INT >= 28) Compat.V28.intoTheNotch(w);
-        if (Build.VERSION.SDK_INT >= 30) {
-            Compat.V30.stepAside(pane);
-            Compat.V30.fullScreen(w);
-        } else if (Build.VERSION.SDK_INT >= 19) {
-            Compat.V19.fullScreen(w);
-        }
+        if (Build.VERSION.SDK_INT >= 30) Compat.V30.stepAside(pane);
         shine();
         update();
     }
@@ -70,7 +65,12 @@ final class Glow extends Dialog implements View.OnClickListener, SeekBar.OnSeekB
     }
 
     void blink() {
-        pane.setBackgroundColor(light.lit() || light.mode() == Light.SCREEN ? TINTS[tint] : Color.BLACK);
+        boolean lit = light.lit() || light.mode() == Light.SCREEN;
+        int color = lit ? TINTS[tint] : Color.BLACK;
+        pane.setBackgroundColor(color);
+        // The strip with the navigation keys shines too. Hiding it would make Android interrupt with
+        // a lecture about full screen, and this app is against interruptions.
+        if (Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), color, lit);
     }
 
     private void shine() {

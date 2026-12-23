@@ -71,33 +71,21 @@ final class Compat {
         }
     }
 
-    @TargetApi(19)
-    @SuppressWarnings("deprecation")
-    static final class V19 {
-        static void fullScreen(Window w) {
-            w.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE
-                    | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
-                    | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_FULLSCREEN
-                    | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
-        }
-    }
-
     @TargetApi(21)
     @SuppressWarnings("deprecation")
     static final class V21 {
         /** Status and navigation bars in the color of the paper, with icons that can be read on it. */
-        static void bars(Window w, Ink ink) {
+        static void bars(Window w, int paper, boolean bright) {
             int version = android.os.Build.VERSION.SDK_INT;
-            boolean bright = ink == Ink.LIGHT;
             // Before Android 6 and 8 the icons are always white, so they need something dark behind.
-            w.setStatusBarColor(version >= 23 || !bright ? ink.paper : Ink.PLUM);
-            w.setNavigationBarColor(version >= 26 || !bright ? ink.paper : Ink.PLUM);
+            w.setStatusBarColor(version >= 23 || !bright ? paper : Ink.PLUM);
+            w.setNavigationBarColor(version >= 26 || !bright ? paper : Ink.PLUM);
             if (version >= 30) {
                 V30.barIcons(w, bright);
             } else if (version >= 23) {
-                int light = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
+                int dark = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
                         | (version >= 26 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0);
-                w.getDecorView().setSystemUiVisibility(bright ? light : 0);
+                w.getDecorView().setSystemUiVisibility(bright ? dark : 0);
             }
             if (version >= 29) V29.noScrim(w);
         }
@@ -154,14 +142,6 @@ final class Compat {
             int both = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
                     | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
             if (bars != null) bars.setSystemBarsAppearance(dark ? both : 0, both);
-        }
-
-        static void fullScreen(Window w) {
-            w.setDecorFitsSystemWindows(false);
-            WindowInsetsController bars = w.getInsetsController();
-            if (bars == null) return;
-            bars.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
-            bars.hide(WindowInsets.Type.systemBars());
         }
 
         /** From Android 15 on we are drawn under the system bars, so step out of their way. */

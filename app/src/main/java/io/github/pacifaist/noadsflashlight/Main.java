@@ -84,7 +84,7 @@ public final class Main extends Activity implements Light.Watcher, View.OnClickL
         Ink ink = dark() ? Ink.DARK : Ink.LIGHT;
         deck.dress(ink);
         deck.mode(light.mode());
-        if (Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), ink);
+        if (Build.VERSION.SDK_INT >= 21) Compat.V21.bars(getWindow(), ink.paper, ink == Ink.LIGHT);
     }
 
     // The light has changed

@@ -6,6 +6,7 @@ Usage: try.py app.apk folder-for-pictures
 """
 import os
 import re
+import struct
 import subprocess
 import sys
 import time
@@ -47,6 +48,7 @@ def shot(name):
 def screen():
     """What is on the screen: [(description or text, x, y)]."""
     for _ in range(5):
+        shell("rm /data/local/tmp/ui.xml", ok=False)
         shell("uiautomator dump /data/local/tmp/ui.xml", ok=False)
         text = shell("cat /data/local/tmp/ui.xml", ok=False)
         if "<hierarchy" in text:
@@ -62,9 +64,21 @@ def screen():
     return found
 
 
+def corner():
+    """The color near the bottom left corner, where there is only background."""
+    shell("screencap /data/local/tmp/raw")
+    adb("pull", "/data/local/tmp/raw", "raw")
+    with open("raw", "rb") as f:
+        data = f.read()
+    w, h = struct.unpack("<II", data[:8])
+    at = len(data) - w * h * 4 + ((h * 3 // 5) * w + 2) * 4
+    return tuple(data[at:at + 3])
+
+
 def tap(name, wait=1.5):
     for what, x, y in screen():
         if what == name or what.startswith(name + ","):
+            say("  tap", what, "at", x, y)
             shell("input tap %d %d" % (x, y))
             time.sleep(wait)
             return True
@@ -135,6 +149,13 @@ shell("input keyevent 4")
 time.sleep(1)
 tap("Light or dark theme")
 shot("6-white")
+if SDK >= 19:  # screenshots come out black in the Android 4.1 emulator
+    say("  background:", corner())
+    if corner() != (255, 255, 255):
+        problems.append("the theme did not turn white")
+        say("  on screen:", screen())
+        tap("Light or dark theme")
+        say("  background after a second tap:", corner())
 tap("About this protest")
 shot("7-protest")
 shell("input keyevent 4")
