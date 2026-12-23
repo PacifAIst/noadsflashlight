@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_name">Linterna SIN ADS</string>
+
+    <string name="sign_1">LINTERNA</string>
+    <string name="sign_2">SIN ANUNCIOS</string>
+    <string name="sign_3">NO ADS FLASHLIGHT</string>
+
+    <string name="light">Linterna</string>
+    <string name="strobe">ESTROBO</string>
+    <string name="screen">PANTALLA</string>
+    <string name="off">APAGAR</string>
+    <string name="on_state">%1$s, encendido</string>
+
+    <string name="timer">Apagar después de</string>
+    <string name="timer_short">TEMPORIZADOR</string>
+    <string name="timer_none">Sin temporizador</string>
+    <string name="brightness">Brillo</string>
+    <string name="speed">Velocidad del estrobo</string>
+    <string name="speed_warning">Puede provocar crisis epilépticas</string>
+
+    <string name="theme">Tema claro u oscuro</string>
+    <string name="about">Sobre esta protesta</string>
+    <string name="donate">DONAR</string>
+    <string name="pass">¡PÁSALO!</string>
+    <string name="pass_text">Una linterna sin anuncios, sin rastreadores y sin tonterías: %1$s</string>
+    <string name="white">Luz blanca</string>
+    <string name="gold">Luz cálida</string>
+    <string name="pink">Luz rosa</string>
+    <string name="red">Luz roja, para no perder la visión nocturna</string>
+
+    <string name="busy">Otra app está usando la cámara. Ciérrala y prueba otra vez.</string>
+
+    <string name="protest_title">ESTO ES UNA PROTESTA</string>
+    <string name="protest">Para encender una luz no hacen falta anuncios. Ni rastreadores. Ni una cuenta. Ni un vídeo antes.\n\nMuchas linternas te piden todo eso para encender un LED diminuto. Esta dice que no.\n\nSe abre al momento, ocupa menos que una foto y no tiene permiso de internet. No podría ponerte un anuncio ni aunque quisiera.</string>
+    <string name="protest_small">Privacidad: no se recoge nada y nada sale de tu móvil. La app solo recuerda tu tema y la posición de los controles.\n\nSoftware libre con licencia AGPL-3.0: léelo, cópialo, cámbialo y compártelo. Se ofrece sin garantía.\n\n© 2026 PacifAIst</string>
+    <string name="code">CÓDIGO FUENTE · AGPL-3.0</string>
+    <string name="privacy">PRIVACIDAD</string>
+    <string name="close">Cerrar</string>
+
+    <string name="channel">Luz encendida</string>
+    <string name="notice">La luz está encendida</string>
+    <string name="notice_text">Toca para abrir. Aquí tampoco hay anuncios.</string>
+    <string name="turn_off">Apagar</string>
+
+    <string name="widget_one">Luz en un toque</string>
+    <string name="widget_row">Luz, SOS, estrobo y pantalla</string>
+    <string name="sos_tile">Luz SOS</string>
+    <string name="strobe_short">Estrobo</string>
+    <string name="screen_short">Luz de pantalla</string>
+</resources>

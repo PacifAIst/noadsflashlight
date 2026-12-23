@@ -1,0 +1,17 @@
+# Build results
+/out/
+build/
+.gradle/
+local.properties
+
+# Never publish a signing key
+*.jks
+*.keystore
+*.p12
+keystore.properties
+*.pepk
+
+# Editors
+.idea/
+*.iml
+.DS_Store

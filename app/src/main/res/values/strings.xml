@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">NO ADS FLASHLIGHT - LINTERNA SIN ANUNCIOS</string>
+    <!-- Under the icon there is room for a dozen letters, so the noun goes first. -->
+    <string name="launcher_name">Flashlight NO ADS</string>
+
+    <!-- The sign: two big lines in your language, one small line in the other. -->
+    <string name="sign_1">NO ADS</string>
+    <string name="sign_2">FLASHLIGHT</string>
+    <string name="sign_3">LINTERNA SIN ANUNCIOS</string>
+
+    <string name="light">Flashlight</string>
+    <string name="sos" translatable="false">SOS</string>
+    <string name="strobe">STROBE</string>
+    <string name="screen">SCREEN</string>
+    <string name="off">OFF</string>
+    <string name="on_state">%1$s, on</string>
+
+    <string name="timer">Switch off after</string>
+    <string name="timer_short">TIMER</string>
+    <string name="timer_none">No timer</string>
+    <string name="timer_minutes" translatable="false">%1$d MIN</string>
+    <string name="brightness">Brightness</string>
+    <string name="speed">Strobe speed</string>
+    <string name="speed_value" translatable="false">%1$d/S</string>
+    <string name="speed_warning">Can trigger seizures</string>
+
+    <string name="theme">Light or dark theme</string>
+    <string name="about">About this protest</string>
+    <string name="donate">DONATE</string>
+    <string name="pass">PASS IT ON</string>
+    <string name="pass_text">A flashlight with no ads, no trackers and no nonsense: %1$s</string>
+    <string name="white">White light</string>
+    <string name="gold">Warm light</string>
+    <string name="pink">Pink light</string>
+    <string name="red">Red light, for night vision</string>
+
+    <string name="busy">Another app is using the camera. Close it and try again.</string>
+
+    <string name="protest_title">THIS IS A PROTEST</string>
+    <string name="protest">Switching on a light doesn\'t need ads. Or trackers. Or an account. Or a video first.\n\nPlenty of flashlight apps want all of that just to light one tiny LED. This one says no.\n\nIt opens at once, it\'s smaller than a photo and it has no internet permission. It couldn\'t show you an ad if it tried.</string>
+    <string name="protest_small">Privacy: nothing is collected and nothing leaves your phone. The app only remembers your theme and your slider positions.\n\nFree software under the AGPL-3.0: read it, copy it, change it, share it. It comes with no warranty.\n\n© 2026 PacifAIst</string>
+    <string name="code">SOURCE CODE · AGPL-3.0</string>
+    <string name="privacy">PRIVACY</string>
+    <string name="close">Close</string>
+
+    <string name="channel">Light on</string>
+    <string name="notice">The light is on</string>
+    <string name="notice_text">Tap to open. There are no ads here either.</string>
+    <string name="turn_off">Turn off</string>
+
+    <string name="widget_one">One-tap light</string>
+    <string name="widget_row">Light, SOS, strobe and screen</string>
+    <string name="sos_tile">SOS light</string>
+    <string name="sos_short" translatable="false">SOS</string>
+    <string name="strobe_short">Strobe</string>
+    <string name="screen_short">Screen light</string>
+</resources>

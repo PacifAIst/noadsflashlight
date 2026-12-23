@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Look for android.permission.INTERNET in this file. It is not here.
+  Without it Android will not let the app open a connection, so it cannot load an ad
+  or send anything about you, whatever the code says.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 5.1 and older only: back then the flash was part of the camera. Newer phones never see these two. -->
+    <uses-permission android:name="android.permission.CAMERA" android:maxSdkVersion="22" />
+    <uses-permission android:name="android.permission.FLASHLIGHT" android:maxSdkVersion="22" />
+
+    <!-- Keep the light on when the screen is off, and keep SOS and the timer ticking. No prompts. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <!-- Nothing is mandatory: with no flash the screen does the job, with no touch the keys do. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+
+    <application
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales"
+        android:supportsRtl="false"
+        android:theme="@style/App">
+
+        <activity
+            android:name=".Main"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density"
+            android:exported="true"
+            android:label="@string/launcher_name"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+
+        <service
+            android:name=".LightService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Flashlight: keeps the light (steady, SOS or strobe) that the user switched on shining while the screen is off, until the user switches it off." />
+        </service>
+
+        <receiver
+            android:name=".Widget"
+            android:exported="false"
+            android:label="@string/widget_one">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_one" />
+        </receiver>
+
+        <receiver
+            android:name=".WidgetRow"
+            android:exported="false"
+            android:label="@string/widget_row">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_row" />
+        </receiver>
+
+        <service
+            android:name=".SosTile"
+            android:exported="true"
+            android:icon="@drawable/ic_sos"
+            android:label="@string/sos_tile"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

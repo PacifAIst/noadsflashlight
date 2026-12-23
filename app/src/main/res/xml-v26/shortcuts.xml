@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Press and hold the app icon. "button" is one of the modes in Light.java. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/to_sos"
+        android:shortcutId="sos"
+        android:shortcutShortLabel="@string/sos_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="io.github.pacifaist.noadsflashlight.Main"
+            android:targetPackage="io.github.pacifaist.noadsflashlight">
+            <extra android:name="button" android:value="2" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/to_screen"
+        android:shortcutId="screen"
+        android:shortcutShortLabel="@string/screen_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="io.github.pacifaist.noadsflashlight.Main"
+            android:targetPackage="io.github.pacifaist.noadsflashlight">
+            <extra android:name="button" android:value="4" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@drawable/to_strobe"
+        android:shortcutId="strobe"
+        android:shortcutShortLabel="@string/strobe_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="io.github.pacifaist.noadsflashlight.Main"
+            android:targetPackage="io.github.pacifaist.noadsflashlight">
+            <extra android:name="button" android:value="3" />
+        </intent>
+    </shortcut>
+</shortcuts>

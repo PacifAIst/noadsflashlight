@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What Android shows for a blink while the app opens. The palette lives in Ink.java. -->
+    <color name="plum">#1B1220</color>
+</resources>

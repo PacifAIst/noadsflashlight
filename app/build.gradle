@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+}
+
+def version = new Properties()
+file('../version.properties').withInputStream { version.load(it) }
+
+android {
+    namespace 'io.github.pacifaist.noadsflashlight'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'io.github.pacifaist.noadsflashlight'
+        minSdk 9
+        targetSdk 36
+        versionCode version.versionCode as int
+        versionName version.versionName
+    }
+
+    // Two editions of the same app. See README.md for why Google Play needs its own.
+    flavorDimensions = ['store']
+    productFlavors {
+        github {
+            dimension 'store'
+            isDefault true
+        }
+        play {
+            dimension 'store'
+        }
+    }
+
+    buildTypes {
+        release {
+            // What you read is what runs: no shrinking and no scrambled names. It is tiny anyway.
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    androidResources {
+        additionalParameters '--no-auto-version'
+    }
+
+    // Everybody gets both languages and all densities. Splitting would save next to nothing.
+    bundle {
+        language {
+            enableSplit = false
+        }
+        density {
+            enableSplit = false
+        }
+    }
+
+    // No encrypted list of libraries inside the app. There are no libraries.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+        // ObsoleteSdkInt and the like: this app really does go back to 2010.
+        disable 'OldTargetApi', 'GradleDependency', 'AndroidGradlePluginVersion'
+    }
+}
