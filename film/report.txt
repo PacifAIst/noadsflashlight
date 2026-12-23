@@ -1,0 +1,5 @@
+  tap Flashlight at 540 1427
+  tap Turn off at 243 1035
+  tap SOS at 203 1911
+  tap Flashlight, on at 540 1427
+No problems.

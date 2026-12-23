@@ -1,0 +1,10 @@
+Success
+  tap Flashlight at 633 1096
+  tap Flashlight, on at 633 1096
+  tap Light or dark theme at 1303 135
+  tap Light or dark theme at 1303 135
+  tap Linterna at 633 1096
+  tap Linterna, encendido at 633 1096
+  tap Tema claro u oscuro at 1303 135
+  tap Tema claro u oscuro at 1303 135
+No problems.
