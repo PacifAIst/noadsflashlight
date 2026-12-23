@@ -1,0 +1,20 @@
+Success
+  tap Flashlight at 540 1427
+  tap SOS at 203 1911
+  tap STROBE at 540 1911
+  tap Flashlight, on at 540 1427
+  tap SCREEN at 877 1911
+  tap Warm light at 416 1744
+  tap Light or dark theme at 101 220
+  tap Light or dark theme at 101 220
+  tap About this protest at 256 220
+  tap Linterna at 540 1427
+  tap SOS at 203 1911
+  tap ESTROBO at 540 1911
+  tap Linterna, encendido at 540 1427
+  tap PANTALLA at 877 1911
+  tap Luz cálida at 416 1744
+  tap Tema claro u oscuro at 101 220
+  tap Tema claro u oscuro at 101 220
+  tap Sobre esta protesta at 256 220
+No problems.
