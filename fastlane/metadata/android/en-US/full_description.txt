@@ -1,3 +1,5 @@
+Only 91 KB in size, less than one photo.
+
 NO ADS FLASHLIGHT - LINTERNA SIN ANUNCIOS
 
 Switching on a light doesn't need ads, trackers, an account or a video first. This flashlight just switches on the light.
@@ -16,15 +18,17 @@ What it does
 
 What it can't do
 • It has no internet permission, so it couldn't show you an ad or send your data anywhere if it tried.
-• It never asks you for anything. On Android 6 and newer it doesn't use the camera permission either.
+• It never asks for a permission. On Android 6 and newer it doesn't use the camera permission either.
 • There is nothing to buy and nothing to sign up for.
 
-It takes up less space than one photo, and its code is open for anybody to read, under the AGPL-3.0 license: https://github.com/PacifAIst/noadsflashlight
+Its code is open for anybody to read, under the AGPL-3.0 license: https://github.com/PacifAIst/noadsflashlight
 
 Careful with the strobe: fast flashes can trigger seizures in people with photosensitive epilepsy.
 
 
 Español
+
+Solo ocupa 91 KB, menos que una foto.
 
 Para encender una luz no hacen falta anuncios, rastreadores, una cuenta ni un vídeo antes. Esta linterna solo enciende la luz.
 
@@ -42,9 +46,9 @@ Qué hace
 
 Qué no puede hacer
 • No tiene permiso de internet, así que no podría ponerte un anuncio ni enviar tus datos aunque quisiera.
-• Nunca te pide nada. En Android 6 y posteriores tampoco usa el permiso de la cámara.
+• Nunca te pide permisos. En Android 6 y posteriores tampoco usa el permiso de la cámara.
 • No hay nada que comprar ni ninguna cuenta que crear.
 
-Ocupa menos que una foto, y cualquiera puede leer su código, con licencia AGPL-3.0: https://github.com/PacifAIst/noadsflashlight
+Cualquiera puede leer su código, con licencia AGPL-3.0: https://github.com/PacifAIst/noadsflashlight
 
 Cuidado con el estrobo: los destellos rápidos pueden provocar crisis en personas con epilepsia fotosensible.

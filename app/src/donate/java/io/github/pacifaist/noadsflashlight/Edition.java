@@ -7,7 +7,7 @@ package io.github.pacifaist.noadsflashlight;
 
 import android.content.Context;
 
-/** GitHub edition: the button in the top right corner is for donations. */
+/** The button in the top right corner is for donations. This is the edition on GitHub and on Google Play. */
 final class Edition {
 
     static final int CORNER = R.string.donate;

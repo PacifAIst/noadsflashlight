@@ -156,8 +156,6 @@ def main():
         version = f.read().split("versionName=")[1].split()[0]
     button("DOWNLOAD THE APK", "%s · ANDROID 2.3 AND NEWER" % version, GOLD, os.path.join(icon.HERE, "download.svg"))
     button("DESCARGAR EL APK", "%s · ANDROID 2.3 O POSTERIOR" % version, GOLD, os.path.join(icon.HERE, "descargar.svg"))
-    button("DONATE", "KEEP IT FREE", PINK, os.path.join(icon.HERE, "donate.svg"))
-    button("DONAR", "QUE SIGA GRATIS", PINK, os.path.join(icon.HERE, "donar.svg"))
     for name, source in (("icon-512", "icon-512"), ("icon-512-no-text", "icon-plain")):
         subprocess.run(["rsvg-convert", "-w", "512", "-h", "512", os.path.join(icon.HERE, source + ".svg"),
                         "-o", os.path.join(out, name + ".png")], check=True)

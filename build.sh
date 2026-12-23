@@ -4,9 +4,10 @@
 # nothing to download. It takes a few seconds.
 #
 #   ./build.sh
-#       out/noadsflashlight-1.0.0.apk        GitHub edition, with the donation button
-#       out/noadsflashlight-1.0.0-play.apk   Google Play edition, to try on a phone
-#       out/noadsflashlight-1.0.0-play.aab   the same, as the bundle that Google Play wants
+#       out/noadsflashlight-1.0.0.apk         the app, with the donation button
+#       out/noadsflashlight-1.0.0.aab         the same, as the bundle that Google Play wants
+#       out/noadsflashlight-1.0.0-share.apk   with "Pass it on" instead, for stores that don't accept
+#       out/noadsflashlight-1.0.0-share.aab   a link to a donation page
 #
 # Needs ANDROID_HOME (with a build-tools and platforms;android-36), JDK 17 and Python 3.
 #
@@ -42,12 +43,12 @@ fi
 export STORE_PASS
 
 SRC=app/src
-for EDITION in github play; do
+for EDITION in donate share; do
     W=out/work/$EDITION
     mkdir -p $W/gen $W/classes $W/dex
     case $EDITION in
-        github) OUT=out/noadsflashlight-$NAME ;;
-        play) OUT=out/noadsflashlight-$NAME-play ;;
+        donate) OUT=out/noadsflashlight-$NAME VERSION=$CODE ;;
+        share) OUT=out/noadsflashlight-$NAME-share VERSION=$((CODE + 1)) ;;  # so that it can take over in a store
     esac
 
     # Resources.
@@ -55,7 +56,7 @@ for EDITION in github play; do
     sed "s/<manifest /<manifest package=\"$PACKAGE\" /" $SRC/main/AndroidManifest.xml > $W/AndroidManifest.xml
     link() {
         "$TOOLS/aapt2" link -I "$ANDROID" --manifest $W/AndroidManifest.xml -A $SRC/main/assets \
-            --min-sdk-version $MIN --target-sdk-version $TARGET --version-code "$CODE" --version-name "$NAME" \
+            --min-sdk-version $MIN --target-sdk-version $TARGET --version-code "$VERSION" --version-name "$NAME" \
             --no-auto-version "$@" $W/res.zip
     }
     link --java $W/gen -o $W/resources.apk
@@ -77,13 +78,11 @@ for EDITION in github play; do
         --v4-signing-enabled false --out $OUT.apk $W/aligned.apk
 
     # The bundle for Google Play.
-    if [ $EDITION = play ]; then
-        link --proto-format -o $W/proto.apk
-        python3 tools/bundle.py $W/proto.apk $W/dex/classes.dex $W/unsigned.aab
-        cp $W/unsigned.aab $OUT.aab
-        "${JDK}jarsigner" -keystore "$KEYSTORE" -storepass:env STORE_PASS -sigalg SHA256withRSA -digestalg SHA-256 \
-            $OUT.aab "$KEY_ALIAS" > /dev/null
-    fi
+    link --proto-format -o $W/proto.apk
+    python3 tools/bundle.py $W/proto.apk $W/dex/classes.dex $W/unsigned.aab
+    cp $W/unsigned.aab $OUT.aab
+    "${JDK}jarsigner" -keystore "$KEYSTORE" -storepass:env STORE_PASS -sigalg SHA256withRSA -digestalg SHA-256 \
+        $OUT.aab "$KEY_ALIAS" > /dev/null
 done
 
 ls -l out/noadsflashlight-"$NAME"*

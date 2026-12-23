@@ -17,15 +17,16 @@ android {
         versionName version.versionName
     }
 
-    // Two editions of the same app. See README.md for why Google Play needs its own.
+    // Two editions of the same app. See README.md for the difference.
     flavorDimensions = ['store']
     productFlavors {
-        github {
+        donate {
             dimension 'store'
             isDefault true
         }
-        play {
+        share {
             dimension 'store'
+            versionCode = (version.versionCode as int) + 1
         }
     }
 

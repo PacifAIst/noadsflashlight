@@ -33,17 +33,22 @@ jobs:
             "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump permissions "$apk" | tee permissions.txt
             ! grep -q android.permission.INTERNET permissions.txt
           done
-      - name: No donation link in the Google Play edition
+      - name: The donation link is in one edition and not in the other
         run: |
-          mkdir play && cd play && unzip -q ../out/*-play.apk
-          ! grep -aq whydonate classes.dex
-      - name: Google's own bundletool accepts the bundle
+          V=$(sed -n 's/^versionName=//p' version.properties)
+          unzip -p "out/noadsflashlight-$V.apk" classes.dex | grep -aq whydonate
+          ! unzip -p "out/noadsflashlight-$V-share.apk" classes.dex | grep -aq whydonate
+      - name: Google's own bundletool accepts the bundles
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release download --repo google/bundletool --pattern 'bundletool-all-*.jar' --output bundletool.jar
-          java -jar bundletool.jar validate --bundle out/*-play.aab
-          java -jar bundletool.jar build-apks --mode universal --bundle out/*-play.aab --output play.apks
+          for aab in out/*.aab; do
+            java -jar bundletool.jar validate --bundle "$aab"
+            java -jar bundletool.jar build-apks --mode universal --bundle "$aab" --output store.apks --overwrite
+            unzip -l store.apks
+            java -jar bundletool.jar get-size total --apks store.apks
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: apk
@@ -59,7 +64,7 @@ jobs:
           distribution: temurin
           java-version: 17
           cache: gradle
-      - run: ./gradlew --no-daemon assembleRelease bundlePlayRelease lintGithubRelease lintPlayRelease
+      - run: ./gradlew --no-daemon assembleRelease bundleRelease lintDonateRelease lintShareRelease
       - if: always()
         uses: actions/upload-artifact@v4
         with:

@@ -8,8 +8,8 @@ package io.github.pacifaist.noadsflashlight;
 import android.content.Context;
 
 /**
- * Google Play edition: Play takes down apps that link to a donation page outside its own billing, so
- * the button in the top right corner passes the word on instead.
+ * For stores that don't accept a link to a donation page: the button in the top right corner passes
+ * the word on instead.
  */
 final class Edition {
 

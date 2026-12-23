@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/PacifAIst/noadsflashlight/releases/latest"><img src="art/download.svg" alt="Download the APK" height="66"></a>
   &nbsp;&nbsp;
-  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/donate.svg" alt="Donate" height="66"></a>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="60"></a>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
   <br><br>
   <a href="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml"><img src="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml/badge.svg" alt="Build"></a>
   <img src="https://img.shields.io/badge/Android-2.3_and_newer-F3CD6B" alt="Android 2.3 and newer">
-  <img src="https://img.shields.io/badge/size-93_KB-F3CD6B" alt="93 KB">
+  <img src="https://img.shields.io/badge/size-91_KB-F3CD6B" alt="91 KB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-F2A7BF" alt="AGPL-3.0"></a>
 </p>
 
@@ -37,7 +37,7 @@
 
 **Does not contain:** ads, trackers, accounts, purchases, internet permission, libraries.
 
-**Net weight:** 93 KB, less than one photo.
+**Net weight:** 91 KB, less than one photo.
 
 ### What you get
 
@@ -92,7 +92,9 @@ Don't take our word for it: the [manifest](app/src/main/AndroidManifest.xml) is 
 
 ## Two editions
 
-The APK on this page has the donation button. Google Play doesn't allow links to outside donation pages, so the edition for Play has a "Pass it on" button in that corner. Everything else is the same. They are signed with different keys: uninstall one before you install the other.
+The app has a donation button in the top right corner. It is voluntary and unlocks nothing, because nothing is locked. For stores that don't accept links to donation pages there is an edition called `share`, with a "Pass it on" button in that corner instead. Everything else is the same.
+
+The APK on this page and the app on Google Play are signed with different keys: uninstall one before you install the other.
 
 ## Build it in seconds
 
@@ -113,3 +115,8 @@ Plain Java, one font and a pair of virtual scissors: there is not one picture in
 ## License
 
 [AGPL-3.0](LICENSE). Use it, study it, change it, share it, and leave it as free as you found it. The lettering is [Protest Strike](https://github.com/octaviopardo/Protest) by Octavio Pardo, under the [SIL Open Font License](art/strike-OFL.txt). There is also a [privacy policy](PRIVACY.md), and it is very short.
+
+<p align="center">
+  Made with ❤️ by PacifAIst<br><br>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="84"></a>
+</p>

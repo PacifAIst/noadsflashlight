@@ -49,9 +49,10 @@ jobs:
         if: github.ref_type != 'tag'
         run: |
           mkdir unsigned && cd unsigned
-          cp ../out/work/github/aligned.apk github.apk
-          cp ../out/work/play/aligned.apk play.apk
-          cp ../out/work/play/unsigned.aab play.aab
+          for e in donate share; do
+            cp ../out/work/$e/aligned.apk $e.apk
+            cp ../out/work/$e/unsigned.aab $e.aab
+          done
           sha256sum * | tee sha256.txt
           git init -q -b unsigned
           git add .
@@ -137,6 +138,8 @@ jobs:
             echo "SHA-256 of the signing certificate:"
             cat tools/certificate.sha256
             echo '```'
+            echo
+            echo '<a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="https://raw.githubusercontent.com/PacifAIst/noadsflashlight/main/art/button.png" alt="Donate" height="60"></a>'
           } > notes.md
           if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
             gh release edit "$GITHUB_REF_NAME" --title "NO ADS FLASHLIGHT $V" --notes-file notes.md

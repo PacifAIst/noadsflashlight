@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/PacifAIst/noadsflashlight/releases/latest"><img src="art/descargar.svg" alt="Descargar el APK" height="66"></a>
   &nbsp;&nbsp;
-  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/donar.svg" alt="Donar" height="66"></a>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donar" height="60"></a>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
   <br><br>
   <a href="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml"><img src="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml/badge.svg" alt="Compilación"></a>
   <img src="https://img.shields.io/badge/Android-2.3_o_posterior-F3CD6B" alt="Android 2.3 o posterior">
-  <img src="https://img.shields.io/badge/tamaño-93_KB-F3CD6B" alt="93 KB">
+  <img src="https://img.shields.io/badge/tamaño-91_KB-F3CD6B" alt="91 KB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-AGPL--3.0-F2A7BF" alt="AGPL-3.0"></a>
 </p>
 
@@ -37,7 +37,7 @@
 
 **No contiene:** anuncios, rastreadores, cuentas, compras, permiso de internet ni bibliotecas.
 
-**Peso neto:** 93 KB, menos que una foto.
+**Peso neto:** 91 KB, menos que una foto.
 
 ### Qué te llevas
 
@@ -92,7 +92,9 @@ No hace falta que nos creas: el [manifiesto](app/src/main/AndroidManifest.xml) o
 
 ## Dos ediciones
 
-El APK de esta página lleva el botón de donar. Google Play no permite enlaces a páginas de donación externas, así que la edición de Play lleva en esa esquina un botón de «¡Pásalo!». Lo demás es igual. Están firmadas con claves distintas: desinstala una antes de instalar la otra.
+La app lleva un botón de donar arriba a la derecha. Es voluntario y no desbloquea nada, porque no hay nada bloqueado. Para las tiendas que no aceptan enlaces a páginas de donación hay una edición llamada `share`, que en esa esquina lleva un botón de «¡Pásalo!». Lo demás es igual.
+
+El APK de esta página y la app de Google Play van firmados con claves distintas: desinstala uno antes de instalar el otro.
 
 ## Compílala en segundos
 
@@ -113,3 +115,8 @@ Java a secas, una fuente y unas tijeras virtuales: en la interfaz no hay ni una 
 ## Licencia
 
 [AGPL-3.0](LICENSE). Úsala, estúdiala, cámbiala, compártela y déjala tan libre como la encontraste. Las letras son [Protest Strike](https://github.com/octaviopardo/Protest), de Octavio Pardo, con [licencia abierta SIL](art/strike-OFL.txt). También hay una [política de privacidad](PRIVACY.md), y es cortísima.
+
+<p align="center">
+  Hecho con ❤️ por PacifAIst<br><br>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="84"></a>
+</p>

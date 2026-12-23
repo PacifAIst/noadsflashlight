@@ -41,10 +41,10 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front none
           disable-animations: true
           script: |
-            python3 tools/photos.py out/noadsflashlight-1.0.0.apk photos/${{ matrix.device }}-github ${{ matrix.device }}
-            adb uninstall io.github.pacifaist.noadsflashlight
-            python3 tools/photos.py out/noadsflashlight-1.0.0-play.apk photos/${{ matrix.device }}-play ${{ matrix.device }}
+            python3 tools/photos.py out/noadsflashlight-1.0.0.apk photos/${{ matrix.device }}-donate ${{ matrix.device }}
             if [ ${{ matrix.device }} = phone ]; then python3 tools/film.py photos/film; fi
+            adb uninstall io.github.pacifaist.noadsflashlight
+            python3 tools/photos.py out/noadsflashlight-1.0.0-share.apk photos/${{ matrix.device }}-share ${{ matrix.device }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
