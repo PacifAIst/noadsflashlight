@@ -40,8 +40,12 @@ def shell(command, **k):
 
 
 def shot(name):
+    target = os.path.abspath(os.path.join(out, name + ".png"))
     shell("screencap -p /data/local/tmp/shot.png")
-    adb("pull", "/data/local/tmp/shot.png", os.path.join(out, name + ".png"))
+    adb("pull", "/data/local/tmp/shot.png", target)
+    if os.path.getsize(target) < 2000:  # all black: the oldest emulators cannot see their own screen
+        os.remove(target)
+        adb("emu", "screenrecord", "screenshot", target, ok=False)
 
 
 def screen():

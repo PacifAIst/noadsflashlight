@@ -38,6 +38,7 @@ def golden():
 say(adb("install", "-r", apk, timeout=300).strip().split("\n")[-1])
 shell("settings put system accelerometer_rotation 0")
 shell("settings put global sysui_demo_allowed 1")
+demo("exit")
 demo("enter")
 demo("clock -e hhmm 0941")
 demo("battery -e level 100 -e plugged false")

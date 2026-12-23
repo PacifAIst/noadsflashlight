@@ -7,7 +7,7 @@ package io.github.pacifaist.noadsflashlight;
 
 import android.content.Context;
 import android.content.res.Resources;
-import android.graphics.Canvas;
+import android.os.Build;
 import android.view.View;
 import android.view.ViewGroup;
 
@@ -22,6 +22,7 @@ final class Deck extends ViewGroup implements Compat.Insettable {
     final Dial dial;
 
     private final float dp;
+    private final View pixel;
     private Ink ink = Ink.DARK;
     private boolean on, dialShown;
     private int left, top, right, bottom;
@@ -42,6 +43,8 @@ final class Deck extends ViewGroup implements Compat.Insettable {
         addView(about = new Btn(c, 7).is(Btn.BARE, Ink.INFO, null, false, r.getString(R.string.about)));
         addView(corner = new Btn(c, 8).is(Btn.CARD, Edition.CORNER_ICON, r.getString(Edition.CORNER), false,
                 r.getString(Edition.CORNER)));
+        pixel = Build.VERSION.SDK_INT < 11 ? Torch9.pixel(c) : null;
+        if (pixel != null) addView(pixel);
         timer(0, -1);
     }
 
@@ -135,6 +138,7 @@ final class Deck extends ViewGroup implements Compat.Insettable {
         float pad = clamp(Math.min(w, h) * .045f, 10, 32);
         if (w > h) wide(w, h, pad);
         else tall(w, h, pad);
+        if (pixel != null) put(pixel, 0, 0, 1, 1);
     }
 
     private void tall(float w, float h, float pad) {

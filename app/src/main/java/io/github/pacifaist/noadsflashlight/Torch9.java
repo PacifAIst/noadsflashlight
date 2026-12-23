@@ -10,6 +10,7 @@ import android.content.pm.PackageManager;
 import android.hardware.Camera;
 import android.os.Build;
 import android.view.SurfaceHolder;
+import android.view.SurfaceView;
 
 import java.util.List;
 
@@ -20,8 +21,7 @@ import java.util.List;
 @SuppressWarnings("deprecation")
 final class Torch9 extends Torch {
 
-    /** Android 2.3 wants a real surface for the preview. Main lends it one pixel. */
-    static volatile SurfaceHolder pixel;
+    private static volatile SurfaceHolder surface;
 
     private final Context c;
     private Camera camera;
@@ -29,6 +29,25 @@ final class Torch9 extends Torch {
 
     Torch9(Context c) {
         this.c = c;
+    }
+
+    /** Android 2.3 wants a real surface to show the preview on, so it gets one: a single pixel. */
+    static SurfaceView pixel(Context c) {
+        SurfaceView v = new SurfaceView(c);
+        v.getHolder().setType(SurfaceHolder.SURFACE_TYPE_PUSH_BUFFERS);
+        v.getHolder().addCallback(new SurfaceHolder.Callback() {
+            @Override public void surfaceCreated(SurfaceHolder h) {
+                surface = h;
+            }
+
+            @Override public void surfaceChanged(SurfaceHolder h, int format, int w, int high) {
+            }
+
+            @Override public void surfaceDestroyed(SurfaceHolder h) {
+                surface = null;
+            }
+        });
+        return v;
     }
 
     @Override boolean find() {
@@ -54,7 +73,7 @@ final class Torch9 extends Torch {
                 && modes.contains(Camera.Parameters.FLASH_MODE_ON)
                 ? Camera.Parameters.FLASH_MODE_ON : Camera.Parameters.FLASH_MODE_TORCH;
         if (Build.VERSION.SDK_INT >= 11) Compat.V11.previewNowhere(camera);
-        else if (pixel != null) camera.setPreviewDisplay(pixel);
+        else if (surface != null) camera.setPreviewDisplay(surface);
         camera.startPreview();
     }
 
