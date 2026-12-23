@@ -20,7 +20,7 @@
   <br><br>
   <a href="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml"><img src="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml/badge.svg" alt="Build"></a>
   <img src="https://img.shields.io/badge/Android-2.3_and_newer-F3CD6B" alt="Android 2.3 and newer">
-  <img src="https://img.shields.io/badge/size-84_KB-F3CD6B" alt="84 KB">
+  <img src="https://img.shields.io/badge/size-93_KB-F3CD6B" alt="93 KB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-F2A7BF" alt="AGPL-3.0"></a>
 </p>
 
@@ -37,7 +37,7 @@
 
 **Does not contain:** ads, trackers, accounts, purchases, internet permission, libraries.
 
-**Net weight:** 84 KB, less than one photo.
+**Net weight:** 93 KB, less than one photo.
 
 ### What you get
 

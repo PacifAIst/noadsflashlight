@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Makes the pictures for GitHub, F-Droid and Google Play out of plain screenshots.
 
-    pip install fonttools
+    pip install fonttools pillow
     python3 art/pictures.py folder-with-screens folder-for-pictures      (needs rsvg-convert)
 
 The screenshots are called en-1.png, en-2.png... and es-1.png, es-2.png..., in the order of WORDS below.
@@ -11,6 +11,8 @@ import os
 import struct
 import subprocess
 import sys
+
+from PIL import Image
 
 import icon
 from icon import CAP, GOLD, PAPER, PINK, PLUM, word, width
@@ -57,6 +59,7 @@ def save(svg, w, h, target):
     done = subprocess.run(["rsvg-convert", "--unlimited", "-w", str(w), "-h", str(h), "-o", target], input=whole.encode())
     if done.returncode:
         raise SystemExit(target)
+    Image.open(target).convert("RGB").save(target)  # the stores want no transparency
 
 
 def banner(w, h, target):
@@ -163,6 +166,10 @@ def main():
             screen = os.path.join(screens, "%s-%d.png" % (lang, n + 1))
             if os.path.exists(screen):
                 sheet(lang, n, screen, os.path.join(out, lang, "%d.png" % (n + 1)))
+        for n, name in enumerate(("1", "5")):
+            screen = os.path.join(screens, "tablet-%s-%s.png" % (lang, name))
+            if os.path.exists(screen):  # without the task bar and its icons
+                Image.open(screen).convert("RGB").crop((0, 0, 2560, 1440)).save(os.path.join(out, lang, "tablet-%d.png" % (n + 1)))
         row = [os.path.join(screens, "%s-%d.png" % (lang, n)) for n in (1, 4, 5, 6, 7)]
         if all(map(os.path.exists, row)):
             strip(row, os.path.join(icon.HERE, "screens-%s.png" % lang), GOLD)

@@ -20,7 +20,7 @@
   <br><br>
   <a href="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml"><img src="https://github.com/PacifAIst/noadsflashlight/actions/workflows/build.yml/badge.svg" alt="Compilación"></a>
   <img src="https://img.shields.io/badge/Android-2.3_o_posterior-F3CD6B" alt="Android 2.3 o posterior">
-  <img src="https://img.shields.io/badge/tamaño-84_KB-F3CD6B" alt="84 KB">
+  <img src="https://img.shields.io/badge/tamaño-93_KB-F3CD6B" alt="93 KB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-AGPL--3.0-F2A7BF" alt="AGPL-3.0"></a>
 </p>
 
@@ -37,7 +37,7 @@
 
 **No contiene:** anuncios, rastreadores, cuentas, compras, permiso de internet ni bibliotecas.
 
-**Peso neto:** 84 KB, menos que una foto.
+**Peso neto:** 93 KB, menos que una foto.
 
 ### Qué te llevas
 
