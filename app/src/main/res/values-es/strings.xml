@@ -33,7 +33,7 @@
 
     <string name="protest_title">ESTO ES UNA PROTESTA</string>
     <string name="protest">Para encender una luz no hacen falta anuncios. Ni rastreadores. Ni una cuenta. Ni un vídeo antes.\n\nMuchas linternas te piden todo eso para encender un LED diminuto. Esta dice que no.\n\nSe abre al momento, ocupa menos que una foto y no tiene permiso de internet. No podría ponerte un anuncio ni aunque quisiera.</string>
-    <string name="protest_small">Privacidad: no se recoge nada y nada sale de tu móvil. La app solo recuerda tu tema y la posición de los controles.\n\nSoftware libre con licencia AGPL-3.0: léelo, cópialo, cámbialo y compártelo. Se ofrece sin garantía.\n\n© 2026 PacifAIst</string>
+    <string name="protest_small">Privacidad: no se recoge nada y nada sale de tu teléfono. La app solo recuerda tu tema y la posición de los controles.\n\nSoftware libre con licencia AGPL-3.0: léelo, cópialo, cámbialo y compártelo. Se ofrece sin garantía.\n\n© 2026 PacifAIst</string>
     <string name="code">CÓDIGO FUENTE · AGPL-3.0</string>
     <string name="privacy">PRIVACIDAD</string>
     <string name="close">Cerrar</string>

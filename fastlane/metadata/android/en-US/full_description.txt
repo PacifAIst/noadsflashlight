@@ -1,0 +1,50 @@
+NO ADS FLASHLIGHT - LINTERNA SIN ANUNCIOS
+
+Switching on a light doesn't need ads, trackers, an account or a video first. This flashlight just switches on the light.
+
+What it does
+• One huge button. The light stays on with the screen off.
+• SOS in proper Morse code.
+• Strobe, from 1 to 15 flashes per second.
+• Screen lamp in white, warm, pink and red. Red keeps your eyes used to the dark.
+• Brightness, on phones whose LED can be dimmed (Android 13 and newer).
+• Timer for 5, 15, 30 or 60 minutes.
+• Widgets for your home screen, from one button to a full panel.
+• An SOS tile for quick settings.
+• Dark and white themes, one tap apart.
+• Phones and tablets with no flash light up with the screen.
+
+What it can't do
+• It has no internet permission, so it couldn't show you an ad or send your data anywhere if it tried.
+• It never asks you for anything. On Android 6 and newer it doesn't use the camera permission either.
+• There is nothing to buy and nothing to sign up for.
+
+It takes up less space than one photo, and its code is open for anybody to read, under the AGPL-3.0 license: https://github.com/PacifAIst/noadsflashlight
+
+Careful with the strobe: fast flashes can trigger seizures in people with photosensitive epilepsy.
+
+
+Español
+
+Para encender una luz no hacen falta anuncios, rastreadores, una cuenta ni un vídeo antes. Esta linterna solo enciende la luz.
+
+Qué hace
+• Un botón enorme. La luz sigue encendida con la pantalla apagada.
+• SOS en código Morse de verdad.
+• Estrobo, de 1 a 15 destellos por segundo.
+• Luz de pantalla blanca, cálida, rosa y roja. La roja no te estropea la visión nocturna.
+• Brillo, en teléfonos con un LED regulable (Android 13 y posteriores).
+• Temporizador de 5, 15, 30 o 60 minutos.
+• Widgets para tu pantalla de inicio, desde un botón hasta un panel completo.
+• Un botón SOS para los ajustes rápidos.
+• Tema oscuro y tema blanco, a un toque.
+• Los teléfonos y tabletas sin flash alumbran con la pantalla.
+
+Qué no puede hacer
+• No tiene permiso de internet, así que no podría ponerte un anuncio ni enviar tus datos aunque quisiera.
+• Nunca te pide nada. En Android 6 y posteriores tampoco usa el permiso de la cámara.
+• No hay nada que comprar ni ninguna cuenta que crear.
+
+Ocupa menos que una foto, y cualquiera puede leer su código, con licencia AGPL-3.0: https://github.com/PacifAIst/noadsflashlight
+
+Cuidado con el estrobo: los destellos rápidos pueden provocar crisis en personas con epilepsia fotosensible.
