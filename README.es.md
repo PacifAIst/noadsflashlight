@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=io.github.pacifaist.noadsflashlight&hl=es"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" height="86"></a>
+  &nbsp;&nbsp;
   <a href="https://github.com/PacifAIst/noadsflashlight/releases/latest"><img src="art/descargar.svg" alt="Descargar el APK" height="66"></a>
   &nbsp;&nbsp;
   <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donar" height="60"></a>
@@ -120,3 +122,5 @@ Java a secas, una fuente y unas tijeras virtuales: en la interfaz no hay ni una 
   Hecho con ❤️ por PacifAIst<br><br>
   <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="84"></a>
 </p>
+
+<sub>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</sub>

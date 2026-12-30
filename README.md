@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=io.github.pacifaist.noadsflashlight&hl=en"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="86"></a>
+  &nbsp;&nbsp;
   <a href="https://github.com/PacifAIst/noadsflashlight/releases/latest"><img src="art/download.svg" alt="Download the APK" height="66"></a>
   &nbsp;&nbsp;
   <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="60"></a>
@@ -120,3 +122,5 @@ Plain Java, one font and a pair of virtual scissors: there is not one picture in
   Made with ❤️ by PacifAIst<br><br>
   <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="art/button.png" alt="Donate" height="84"></a>
 </p>
+
+<sub>Google Play and the Google Play logo are trademarks of Google LLC.</sub>
