@@ -108,7 +108,7 @@ jobs:
           arch: ${{ matrix.arch }}
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back emulated -camera-front none
           disable-animations: true
-          script: python3 tools/try.py out/noadsflashlight-1.0.0.apk shots/${{ matrix.api }}
+          script: python3 tools/try.py out/noadsflashlight-$(sed -n s/^versionName=//p version.properties).apk shots/${{ matrix.api }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
