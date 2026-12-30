@@ -1,0 +1,504 @@
+idRuntime( 1970): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 1970): GC_CONCURRENT freed 201K, 76% free 503K/2048K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 1985): 
+D/AndroidRuntime( 1985): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 1985): CheckJNI is ON
+D/dalvikvm( 1985): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 1985): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 1985): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 1985): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 1985): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 1985): Shutting down VM
+I/AndroidRuntime( 1985): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 1985): GC_CONCURRENT freed 100K, 79% free 442K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2005): 
+D/AndroidRuntime( 2005): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2005): CheckJNI is ON
+D/dalvikvm( 2005): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2005): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2005): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2005): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2005): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2005): Shutting down VM
+I/AndroidRuntime( 2005): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2005): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1732): GC_CONCURRENT freed 203K, 5% free 6173K/6471K, paused 1ms+1ms, total 3ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1366): GC_CONCURRENT freed 634K, 48% free 8341K/15943K, paused 1ms+1ms, total 9ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1620): GC_CONCURRENT freed 233K, 6% free 6148K/6535K, paused 1ms+1ms, total 3ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2022): 
+D/AndroidRuntime( 2022): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2022): CheckJNI is ON
+D/dalvikvm( 2022): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2022): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2022): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2022): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2022): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2022): Shutting down VM
+I/AndroidRuntime( 2022): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2022): GC_CONCURRENT freed 201K, 76% free 503K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2037): 
+D/AndroidRuntime( 2037): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2037): CheckJNI is ON
+D/dalvikvm( 2037): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2037): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2037): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2037): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2037): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2037): Shutting down VM
+I/AndroidRuntime( 2037): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2037): GC_CONCURRENT freed 100K, 79% free 442K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2054): 
+D/AndroidRuntime( 2054): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2054): CheckJNI is ON
+D/dalvikvm( 2054): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2054): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2054): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2054): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2054): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2054): Shutting down VM
+I/AndroidRuntime( 2054): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2054): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2070): 
+D/AndroidRuntime( 2070): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2070): CheckJNI is ON
+D/dalvikvm( 2070): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2070): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2070): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2070): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2070): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2070): Shutting down VM
+I/AndroidRuntime( 2070): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2070): GC_CONCURRENT freed 201K, 76% free 503K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2085): 
+D/AndroidRuntime( 2085): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2085): CheckJNI is ON
+D/dalvikvm( 2085): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2085): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2085): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2085): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2085): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2085): Shutting down VM
+I/AndroidRuntime( 2085): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2085): GC_CONCURRENT freed 100K, 79% free 442K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2106): 
+D/AndroidRuntime( 2106): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2106): CheckJNI is ON
+D/dalvikvm( 2106): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2106): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2106): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2106): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2106): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2106): Shutting down VM
+D/dalvikvm( 2106): GC_CONCURRENT freed 201K, 76% free 503K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2121): 
+D/AndroidRuntime( 2121): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2121): CheckJNI is ON
+D/dalvikvm( 2121): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2121): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2121): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2121): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2121): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2121): Shutting down VM
+I/AndroidRuntime( 2121): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2121): GC_CONCURRENT freed 100K, 79% free 442K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2138): 
+D/AndroidRuntime( 2138): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2138): CheckJNI is ON
+D/dalvikvm( 2138): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2138): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2138): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2138): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2138): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2138): Shutting down VM
+D/dalvikvm( 2138): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 2138): NOTE: attach of thread 'Binder_3' failed
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2153): 
+D/AndroidRuntime( 2153): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2153): CheckJNI is ON
+D/dalvikvm( 2153): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2153): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2153): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2153): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2153): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2153): Shutting down VM
+D/dalvikvm( 2153): GC_CONCURRENT freed 201K, 76% free 503K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 2153): NOTE: attach of thread 'Binder_3' failed
+D/AndroidRuntime( 2168): 
+D/AndroidRuntime( 2168): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2168): CheckJNI is ON
+D/dalvikvm( 2168): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2168): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2168): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2168): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2168): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2168): Shutting down VM
+I/AndroidRuntime( 2168): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2168): GC_CONCURRENT freed 100K, 79% free 442K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2181): 
+D/AndroidRuntime( 2181): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2181): CheckJNI is ON
+D/dalvikvm( 2181): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2181): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2181): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2181): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2181): Calling main entry com.android.commands.monkey.Monkey
+I/ActivityManager( 1366): START {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main u=0} from pid 2181
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1932): GC_CONCURRENT freed 199K, 5% free 6177K/6471K, paused 0ms+0ms, total 2ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c621a8
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c621a8
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c62440
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c912f0
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/dalvikvm( 2193): Turning on JNI app bug workarounds for target SDK version 9...
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/ActivityManager( 1366): START {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main u=0} from pid 2181
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1932): GC_CONCURRENT freed 391K, 9% free 6183K/6727K, paused 10ms+0ms, total 12ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/ActivityManager( 1366): START {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main u=0} from pid 2181
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96ca8eb0
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96ca9108
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96ca8c58
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96ca9108
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca9360
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c621a8
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Btn@96c6bc68
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/ActivityManager( 1366): START {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main u=0} from pid 2181
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1366): WAIT_FOR_CONCURRENT_GC blocked 0ms
+D/dalvikvm( 1366): GC_EXPLICIT freed 418K, 48% free 8335K/15943K, paused 0ms+0ms, total 4ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1932): GC_CONCURRENT freed 361K, 8% free 6212K/6727K, paused 10ms+10ms, total 22ms
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/ActivityManager( 1366): START {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main u=0} from pid 2181
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+D/InputEventConsistencyVerifier( 1932):   in io.github.pacifaist.noadsflashlight.Dial@96ca4990
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+I/AndroidRuntime( 2181): VM exiting with result code 0.
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main] updateTexImage: clearing GL error: 0x502

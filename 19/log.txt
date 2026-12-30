@@ -1,0 +1,538 @@
+W/ActivityManager( 1548): No content provider found for permission revoke: file:///data/local/tmp/noadsflashlight-1.0.1.apk
+W/ActivityManager( 1548): No content provider found for permission revoke: file:///data/local/tmp/noadsflashlight-1.0.1.apk
+I/ActivityManager( 1548): Force stopping io.github.pacifaist.noadsflashlight appid=10052 user=-1: update pkg
+W/PackageManager( 1548): Unknown permission android.permission.FOREGROUND_SERVICE in package io.github.pacifaist.noadsflashlight
+W/PackageManager( 1548): Unknown permission android.permission.FOREGROUND_SERVICE_SPECIAL_USE in package io.github.pacifaist.noadsflashlight
+W/PackageManager( 1548): Unknown permission android.permission.POST_NOTIFICATIONS in package io.github.pacifaist.noadsflashlight
+D/BackupManagerService( 1548): Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) }
+I/ActivityManager( 1548): START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2189
+I/ActivityManager( 1548): Start proc io.github.pacifaist.noadsflashlight for activity io.github.pacifaist.noadsflashlight/.Main: pid=2200 uid=10052 gids={50052}
+D/dalvikvm( 1548): GC_CONCURRENT freed 753K, 55% free 5738K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5737K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 759K, 55% free 5739K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5737K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 773K, 55% free 5740K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5737K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5737K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 774K, 55% free 5739K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 2252): DexOpt: load 1ms, verify+opt 0ms, 225028 bytes
+D/dalvikvm( 1877): GC_CONCURRENT freed 286K, 12% free 2948K/3316K, paused 0ms+0ms, total 1ms
+D/dalvikvm( 1961): GC_CONCURRENT freed 205K, 10% free 2833K/3120K, paused 0ms+0ms, total 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 648K, 55% free 5746K/12544K, paused 2ms+1ms, total 6ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 774K, 55% free 5746K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 771K, 55% free 5743K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 765K, 55% free 5743K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 765K, 55% free 5742K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 55% free 5744K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 765K, 55% free 5743K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 55% free 5743K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 762K, 55% free 5743K/12544K, paused 0ms+2ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 55% free 5743K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 763K, 55% free 5743K/12544K, paused 0ms+2ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 769K, 55% free 5742K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 773K, 55% free 5743K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5743K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 743K, 55% free 5742K/12544K, paused 0ms+2ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5741K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 764K, 55% free 5744K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5743K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 761K, 55% free 5743K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5743K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5741K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 768K, 55% free 5746K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5745K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5745K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 766K, 55% free 5742K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5742K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5743K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5744K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5741K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5741K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 761K, 55% free 5744K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 55% free 5745K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 771K, 55% free 5743K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 771K, 55% free 5742K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 765K, 55% free 5742K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5741K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 654K, 55% free 5769K/12544K, paused 0ms+1ms, total 7ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 811K, 55% free 5741K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 649K, 55% free 5741K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5741K/12544K, paused 1ms+0ms, total 7ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 8ms
+D/AndroidRuntime( 2268): 
+D/AndroidRuntime( 2268): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2268): CheckJNI is ON
+D/dalvikvm( 2268): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2268): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2268): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2268): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2268): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2268): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/dalvikvm( 1548): GC_CONCURRENT freed 649K, 55% free 5741K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5741K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/AndroidRuntime( 2268): Calling main entry com.android.commands.uiautomator.Launcher
+D/dalvikvm( 1548): GC_CONCURRENT freed 771K, 55% free 5747K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5748K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 774K, 55% free 5750K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5753K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 784K, 55% free 5747K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5748K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5748K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5747K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5753K/12544K, paused 0ms+2ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 784K, 55% free 5747K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5748K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5747K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5747K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 54% free 5786K/12544K, paused 0ms+0ms, total 8ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 818K, 55% free 5755K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 784K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5750K/12544K, paused 1ms+0ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 772K, 55% free 5752K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 704K, 55% free 5754K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5753K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5751K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5750K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 768K, 55% free 5751K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 773K, 55% free 5752K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5751K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5750K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5752K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5751K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 768K, 55% free 5751K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 762K, 55% free 5751K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 766K, 55% free 5751K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 774K, 55% free 5751K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 770K, 55% free 5751K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 764K, 55% free 5751K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 768K, 55% free 5751K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5752K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5753K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 771K, 55% free 5756K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 777K, 55% free 5754K/12544K, paused 1ms+2ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 782K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5751K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 680K, 55% free 5752K/12544K, paused 0ms+1ms, total 5ms
+D/AndroidRuntime( 2268): Shutting down VM
+D/dalvikvm( 2268): GC_CONCURRENT freed 200K, 25% free 625K/828K, paused 0ms+0ms, total 0ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5751K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5752K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5752K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5751K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5752K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5751K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5752K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5752K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5752K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/AndroidRuntime( 2287): 
+D/AndroidRuntime( 2287): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2287): CheckJNI is ON
+D/dalvikvm( 1548): GC_CONCURRENT freed 651K, 55% free 5751K/12544K, paused 2ms+0ms, total 7ms
+D/dalvikvm( 2287): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2287): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2287): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2287): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2287): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2287): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/dalvikvm( 1548): GC_CONCURRENT freed 651K, 55% free 5750K/12544K, paused 2ms+1ms, total 6ms
+D/AndroidRuntime( 2287): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2287): Shutting down VM
+D/dalvikvm( 2287): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 778K, 55% free 5750K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 774K, 55% free 5755K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 55% free 5759K/12544K, paused 0ms+1ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5757K/12544K, paused 0ms+1ms, total 8ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 6ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 782K, 55% free 5756K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5756K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5759K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 784K, 55% free 5756K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5757K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5757K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5756K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5757K/12544K, paused 1ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5757K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5756K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5757K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5756K/12544K, paused 0ms+2ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 775K, 55% free 5758K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 783K, 55% free 5756K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5756K/12544K, paused 0ms+1ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5756K/12544K, paused 1ms+0ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5757K/12544K, paused 1ms+1ms, total 7ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 763K, 55% free 5758K/12544K, paused 4ms+1ms, total 11ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 656K, 55% free 5755K/12544K, paused 1ms+1ms, total 6ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 1ms+0ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+1ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 1ms+0ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+0ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 773K, 55% free 5758K/12544K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 767K, 55% free 5757K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5757K/12544K, paused 1ms+3ms, total 7ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 782K, 55% free 5755K/12544K, paused 1ms+1ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5755K/12544K, paused 2ms+1ms, total 6ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 769K, 55% free 5756K/12544K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 781K, 55% free 5755K/12544K, paused 0ms+0ms, total 5ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 1ms+2ms, total 6ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 763K, 55% free 5759K/12544K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 785K, 55% free 5755K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 779K, 55% free 5756K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 780K, 55% free 5755K/12544K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 770K, 55% free 5758K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 653K, 54% free 5850K/12544K, paused 0ms+0ms, total 6ms
+D/dalvikvm( 1737): GC_CONCURRENT freed 359K, 15% free 3327K/3880K, paused 0ms+0ms, total 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 776K, 54% free 5818K/12544K, paused 1ms+1ms, total 6ms
+D/dalvikvm( 1737): GC_CONCURRENT freed 476K, 15% free 3301K/3880K, paused 0ms+0ms, total 1ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 684K, 54% free 5840K/12544K, paused 0ms+1ms, total 3ms
+D/dalvikvm( 1737): GC_CONCURRENT freed 476K, 16% free 3280K/3880K, paused 1ms+0ms, total 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 814K, 54% free 5827K/12544K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/dalvikvm( 1548): GC_CONCURRENT freed 792K, 53% free 5920K/12544K, paused 1ms+1ms, total 7ms
+D/dalvikvm( 1737): GC_CONCURRENT freed 404K, 15% free 3320K/3880K, paused 0ms+1ms, total 2ms
+D/AndroidRuntime( 2311): 
+D/AndroidRuntime( 2311): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2311): CheckJNI is ON
+D/dalvikvm( 2311): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2311): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2311): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2311): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2311): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2311): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2311): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2311): Shutting down VM
+D/dalvikvm( 2311): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2324): 
+D/AndroidRuntime( 2324): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2324): CheckJNI is ON
+D/dalvikvm( 2324): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2324): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2324): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2324): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2324): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2324): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2324): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2324): Shutting down VM
+D/dalvikvm( 2324): GC_CONCURRENT freed 200K, 25% free 625K/828K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2338): 
+D/AndroidRuntime( 2338): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2338): CheckJNI is ON
+D/dalvikvm( 2338): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2338): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2338): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2338): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2338): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2338): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2338): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2338): Shutting down VM
+D/dalvikvm( 2338): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2359): 
+D/AndroidRuntime( 2359): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2359): CheckJNI is ON
+D/dalvikvm( 2359): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2359): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2359): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2359): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2359): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2359): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2359): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2359): Shutting down VM
+D/dalvikvm( 2359): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+1ms, total 1ms
+D/AndroidRuntime( 2372): 
+D/AndroidRuntime( 2372): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2372): CheckJNI is ON
+D/dalvikvm( 2372): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2372): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2372): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2372): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2372): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2372): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2372): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2372): Shutting down VM
+D/dalvikvm( 2372): GC_CONCURRENT freed 200K, 25% free 624K/828K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2386): 
+D/AndroidRuntime( 2386): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2386): CheckJNI is ON
+D/dalvikvm( 2386): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2386): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2386): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2386): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2386): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2386): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2386): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2386): Shutting down VM
+D/dalvikvm( 2386): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2419): 
+D/AndroidRuntime( 2419): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2419): CheckJNI is ON
+D/dalvikvm( 2419): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2419): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2419): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2419): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2419): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2419): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2419): Calling main entry com.android.commands.uiautomator.Launcher
+D/dalvikvm( 1939): GC_CONCURRENT freed 275K, 12% free 2763K/3120K, paused 0ms+1ms, total 2ms
+D/AndroidRuntime( 2419): Shutting down VM
+D/dalvikvm( 2419): GC_CONCURRENT freed 200K, 25% free 625K/828K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 2436): 
+D/AndroidRuntime( 2436): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2436): CheckJNI is ON
+D/dalvikvm( 2436): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2436): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2436): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2436): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2436): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2436): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2436): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2436): Shutting down VM
+D/dalvikvm( 2436): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+1ms, total 1ms
+D/AndroidRuntime( 2456): 
+D/AndroidRuntime( 2456): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2456): CheckJNI is ON
+D/dalvikvm( 2456): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2456): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2456): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2456): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2456): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2456): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2456): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2456): Shutting down VM
+D/dalvikvm( 2456): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2467): 
+D/AndroidRuntime( 2467): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2467): CheckJNI is ON
+D/dalvikvm( 2467): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2467): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2467): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2467): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2467): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2467): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2467): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 2467): Shutting down VM
+D/dalvikvm( 2467): GC_CONCURRENT freed 94K, 16% free 553K/652K, paused 0ms+0ms, total 0ms
+D/dalvikvm( 1718): GC_CONCURRENT freed 328K, 13% free 2950K/3380K, paused 1ms+0ms, total 2ms
+D/dalvikvm( 1548): GC_EXPLICIT freed 688K, 54% free 5795K/12496K, paused 0ms+0ms, total 5ms
+D/AndroidRuntime( 2484): 
+D/AndroidRuntime( 2484): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2484): CheckJNI is ON
+D/dalvikvm( 2484): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2484): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2484): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2484): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2484): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2484): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2484): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 2484): Shutting down VM
+D/dalvikvm( 2484): GC_CONCURRENT freed 94K, 16% free 553K/652K, paused 0ms+0ms, total 0ms
+D/dalvikvm( 1548): GC_EXPLICIT freed 72K, 54% free 5755K/12496K, paused 0ms+1ms, total 5ms
+D/AndroidRuntime( 2497): 
+D/AndroidRuntime( 2497): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2497): CheckJNI is ON
+D/dalvikvm( 2497): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2497): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2497): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2497): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2497): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2497): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2497): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2497): Shutting down VM
+D/dalvikvm( 2497): GC_CONCURRENT freed 200K, 25% free 625K/828K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2511): 
+D/AndroidRuntime( 2511): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2511): CheckJNI is ON
+D/dalvikvm( 2511): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2511): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2511): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2511): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2511): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2511): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2511): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2511): Shutting down VM
+D/dalvikvm( 2511): GC_CONCURRENT freed 98K, 16% free 557K/660K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2526): 
+D/AndroidRuntime( 2526): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2526): CheckJNI is ON
+D/dalvikvm( 2526): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2526): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2526): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2526): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2526): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2526): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+D/AndroidRuntime( 2526): Calling main entry com.android.commands.monkey.Monkey
+I/ActivityManager( 1548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2526
+I/ActivityManager( 1548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2526
+D/dalvikvm( 2200): GC_CONCURRENT freed 219K, 9% free 3222K/3524K, paused 0ms+0ms, total 1ms
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Dial{950b8330 VFED.... .F....ID 32,462-288,520}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950bb7b0 VFED..C. .F....ID 32,536-288,608}
+I/ActivityManager( 1548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2526
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950b7850 VFED..C. .F....ID 100,395-151,446}
+I/ActivityManager( 1548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2526
+I/ActivityManager( 1548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from pid 2526
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950bb7b0 VFED..C. .F....ID 32,536-288,608}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Dial{950b8330 VFED.... .F....ID 32,462-288,520}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95025d70 VFED..C. .F....ID 73,267-248,442}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950262b0 VFED..C. .F....ID 114,451-205,540}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95026770 VFED..C. .F....ID 14,548-305,600}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Dial{950d45f0 VFED.... .F....ID 32,462-288,520}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d1810 VFED..C. .F....ID 32,536-288,608}
+D/dalvikvm( 1548): GC_CONCURRENT freed 556K, 53% free 5936K/12496K, paused 1ms+0ms, total 10ms
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d1810 VFED..C. .F....ID 32,536-288,608}
+D/dalvikvm( 2200): GC_CONCURRENT freed 394K, 13% free 3217K/3692K, paused 0ms+0ms, total 1ms
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d3b10 VFED..C. .F....ID 100,395-151,446}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d3eb0 VFED..C. .F....ID 169,395-220,446}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d4250 VFED..C. .F....ID 237,395-288,446}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{950d1810 VFED..C. .F....ID 32,536-288,608}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Dial{950d45f0 VFED.... .F....ID 32,462-288,520}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95030f58 VFED..C. .F...... 51,4-95,48}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95030f58 VFED..C. .F....ID 51,4-95,48}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95025d70 VFED..C. .F....ID 73,267-248,442}
+I/AndroidRuntime( 2526): VM exiting with result code 0.
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95026030 VFED..C. .F....ID 14,451-105,540}
+D/InputEventConsistencyVerifier( 2200):   in io.github.pacifaist.noadsflashlight.Btn{95030d18 VFED..C. .F....ID 7,4-51,48}

@@ -1,0 +1,117 @@
+12-30 17:16:21.152  2574  2574 D AndroidRuntime: Shutting down VM
+12-30 17:16:21.471  2593  2593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:21.472  2593  2593 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:21.490  2593  2593 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+12-30 17:16:21.507  2601  2612 D DefContainer: Copying /data/local/tmp/noadsflashlight-1.0.1.apk to base.apk
+12-30 17:16:21.512  1562  1586 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl1761640195.tmp/base.apk pkg=io.github.pacifaist.noadsflashlight isa=x86 vmSafeMode=false debuggable=false oatDir = /data/app/vmdl1761640195.tmp/oat
+12-30 17:16:21.561  1562  1586 W PackageManager: Unknown permission android.permission.FOREGROUND_SERVICE in package io.github.pacifaist.noadsflashlight
+12-30 17:16:21.561  1562  1586 W PackageManager: Unknown permission android.permission.FOREGROUND_SERVICE_SPECIAL_USE in package io.github.pacifaist.noadsflashlight
+12-30 17:16:21.561  1562  1586 W PackageManager: Unknown permission android.permission.POST_NOTIFICATIONS in package io.github.pacifaist.noadsflashlight
+12-30 17:16:21.573  2593  2593 I AndroidRuntime: VM exiting with result code 0.
+12-30 17:16:21.667  2636  2636 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:21.668  2636  2636 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:21.686  2636  2636 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-30 17:16:21.687  2636  2636 D AndroidRuntime: Shutting down VM
+12-30 17:16:21.962  2651  2651 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:21.962  2651  2651 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:21.980  2651  2651 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:21.981  1562  1574 I ActivityManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+12-30 17:16:21.995  1562  1573 I ActivityManager: Start proc 2660:io.github.pacifaist.noadsflashlight/u0a55 for activity io.github.pacifaist.noadsflashlight/.Main
+12-30 17:16:21.998  2660  2660 W System  : ClassLoader referenced unknown path: /data/app/io.github.pacifaist.noadsflashlight-1/lib/x86
+12-30 17:16:22.766  1562  1581 I ActivityManager: Displayed io.github.pacifaist.noadsflashlight/.Main: +782ms
+12-30 17:16:22.766  2651  2651 D AndroidRuntime: Shutting down VM
+12-30 17:16:26.041  2680  2680 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:26.042  2680  2680 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:26.060  2680  2680 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:26.063  2680  2680 D AndroidRuntime: Shutting down VM
+12-30 17:16:27.365  2695  2695 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:27.366  2695  2695 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:27.384  2695  2695 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:27.387  2695  2695 D AndroidRuntime: Shutting down VM
+12-30 17:16:27.672  2706  2706 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:27.673  2706  2706 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:27.692  2706  2706 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:28.706  2706  2706 D AndroidRuntime: Shutting down VM
+12-30 17:16:28.985  2718  2718 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:28.985  2718  2718 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:29.003  2718  2718 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:29.005  2718  2718 D AndroidRuntime: Shutting down VM
+12-30 17:16:31.396  2737  2737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:31.396  2737  2737 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:31.414  2737  2737 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:31.417  2737  2737 D AndroidRuntime: Shutting down VM
+12-30 17:16:31.739  2746  2746 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:31.740  2746  2746 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:31.757  2746  2746 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:31.761  2746  2746 D AndroidRuntime: Shutting down VM
+12-30 17:16:33.047  2757  2757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:33.047  2757  2757 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:33.066  2757  2757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:34.077  2757  2757 D AndroidRuntime: Shutting down VM
+12-30 17:16:34.354  2769  2769 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:34.355  2769  2769 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:34.373  2769  2769 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:34.374  2769  2769 D AndroidRuntime: Shutting down VM
+12-30 17:16:36.175  2785  2785 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:36.176  2785  2785 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:36.194  2785  2785 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:36.196  2785  2785 D AndroidRuntime: Shutting down VM
+12-30 17:16:36.518  2794  2794 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:36.518  2794  2794 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:36.536  2794  2794 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:36.540  2794  2794 D AndroidRuntime: Shutting down VM
+12-30 17:16:37.819  2805  2805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:37.820  2805  2805 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:37.839  2805  2805 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:38.849  2805  2805 D AndroidRuntime: Shutting down VM
+12-30 17:16:39.132  2817  2817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:39.132  2817  2817 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:39.150  2817  2817 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:39.152  2817  2817 D AndroidRuntime: Shutting down VM
+12-30 17:16:40.957  2833  2833 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:40.958  2833  2833 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:40.976  2833  2833 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:40.978  2833  2833 D AndroidRuntime: Shutting down VM
+12-30 17:16:41.318  2854  2854 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:41.318  2854  2854 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:41.337  2854  2854 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:42.348  2854  2854 D AndroidRuntime: Shutting down VM
+12-30 17:16:42.625  2866  2866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:42.626  2866  2866 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:42.644  2866  2866 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:42.646  2866  2866 D AndroidRuntime: Shutting down VM
+12-30 17:16:44.466  2882  2882 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:44.467  2882  2882 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:44.487  2882  2882 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:44.489  2882  2882 D AndroidRuntime: Shutting down VM
+12-30 17:16:44.770  2891  2891 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:44.770  2891  2891 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:44.788  2891  2891 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:44.792  2891  2891 D AndroidRuntime: Shutting down VM
+12-30 17:16:46.071  2900  2900 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:46.072  2900  2900 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:46.091  2900  2900 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-30 17:16:46.095  2900  2900 D AndroidRuntime: Shutting down VM
+12-30 17:16:49.403  2917  2917 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:49.404  2917  2917 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:49.422  2917  2917 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-30 17:16:49.424  2917  2917 D AndroidRuntime: Shutting down VM
+12-30 17:16:49.703  2926  2926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:49.704  2926  2926 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:49.722  2926  2926 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-30 17:16:49.727  2926  2926 D AndroidRuntime: Shutting down VM
+12-30 17:16:52.009  2937  2937 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:52.009  2937  2937 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:52.028  2937  2937 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:53.040  2937  2937 D AndroidRuntime: Shutting down VM
+12-30 17:16:53.317  2949  2949 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:53.318  2949  2949 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:53.336  2949  2949 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:53.337  2949  2949 D AndroidRuntime: Shutting down VM
+12-30 17:16:55.117  2959  2959 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-30 17:16:55.118  2959  2959 D AndroidRuntime: CheckJNI is OFF
+12-30 17:16:55.136  2959  2959 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-30 17:16:55.143  1562  1573 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+12-30 17:16:55.828  1562  2244 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+12-30 17:16:58.004  1562  2058 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+12-30 17:17:00.441  2959  2959 I AndroidRuntime: VM exiting with result code 0.

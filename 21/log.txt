@@ -1,0 +1,132 @@
+D/AndroidRuntime( 2438): Shutting down VM
+D/AndroidRuntime( 2460): 
+D/AndroidRuntime( 2460): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2460): CheckJNI is ON
+D/AndroidRuntime( 2460): Calling main entry com.android.commands.pm.Pm
+D/DefContainer( 2471): Copying /data/local/tmp/noadsflashlight-1.0.1.apk to base.apk
+D/PackageManager( 1483): Renaming /data/app/vmdl2117453281.tmp to /data/app/io.github.pacifaist.noadsflashlight-1
+I/art     ( 1483): DexFile_isDexOptNeeded failed to open oat file '/data/dalvik-cache/x86/data@app@io.github.pacifaist.noadsflashlight-1@base.apk@classes.dex' for file location '/data/app/io.github.pacifaist.noadsflashlight-1/base.apk': Failed to open oat filename for reading: No such file or directory
+I/art     ( 1483): DexFile_isDexOptNeeded failed to open oat file '/data/app/io.github.pacifaist.noadsflashlight-1/x86/base.odex' for file location '/data/app/io.github.pacifaist.noadsflashlight-1/base.apk': Failed to open oat filename for reading: No such file or directory
+I/PackageManager( 1483): Running dexopt on: /data/app/io.github.pacifaist.noadsflashlight-1/base.apk pkg=io.github.pacifaist.noadsflashlight isa=x86 vmSafeMode=false
+I/dex2oat ( 2488): /system/bin/dex2oat --zip-fd=5 --zip-location=/data/app/io.github.pacifaist.noadsflashlight-1/base.apk --oat-fd=6 --oat-location=/data/dalvik-cache/x86/data@app@io.github.pacifaist.noadsflashlight-1@base.apk@classes.dex --instruction-set=x86 --instruction-set-features=default --runtime-arg -Xms64m --runtime-arg -Xmx512m
+W/PackageManager( 1483): Unknown permission android.permission.FOREGROUND_SERVICE in package io.github.pacifaist.noadsflashlight
+W/PackageManager( 1483): Unknown permission android.permission.FOREGROUND_SERVICE_SPECIAL_USE in package io.github.pacifaist.noadsflashlight
+W/PackageManager( 1483): Unknown permission android.permission.POST_NOTIFICATIONS in package io.github.pacifaist.noadsflashlight
+D/BackupManagerService( 1483): Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) }
+D/AndroidRuntime( 2460): Shutting down VM
+D/AndroidRuntime( 2510): 
+D/AndroidRuntime( 2510): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2510): CheckJNI is ON
+D/AndroidRuntime( 2510): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 2510): Shutting down VM
+D/AndroidRuntime( 2522): 
+D/AndroidRuntime( 2522): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2522): CheckJNI is ON
+D/AndroidRuntime( 2522): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+I/ActivityManager( 1483): Start proc io.github.pacifaist.noadsflashlight for activity io.github.pacifaist.noadsflashlight/.Main: pid=2534 uid=10053 gids={50053, 9997} abi=x86
+I/ActivityManager( 1483): Displayed io.github.pacifaist.noadsflashlight/.Main: +363ms
+D/AndroidRuntime( 2522): Shutting down VM
+D/AndroidRuntime( 2567): 
+D/AndroidRuntime( 2567): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2567): CheckJNI is ON
+D/AndroidRuntime( 2567): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2567): Shutting down VM
+D/AndroidRuntime( 2587): 
+D/AndroidRuntime( 2587): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2587): CheckJNI is ON
+D/AndroidRuntime( 2587): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2587): Shutting down VM
+D/AndroidRuntime( 2603): 
+D/AndroidRuntime( 2603): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2603): CheckJNI is ON
+D/AndroidRuntime( 2603): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2603): Shutting down VM
+D/AndroidRuntime( 2624): 
+D/AndroidRuntime( 2624): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2624): CheckJNI is ON
+D/AndroidRuntime( 2624): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2624): Shutting down VM
+D/AndroidRuntime( 2638): 
+D/AndroidRuntime( 2638): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2638): CheckJNI is ON
+D/AndroidRuntime( 2638): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2638): Shutting down VM
+D/AndroidRuntime( 2653): 
+D/AndroidRuntime( 2653): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2653): CheckJNI is ON
+D/AndroidRuntime( 2653): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2653): Shutting down VM
+D/AndroidRuntime( 2672): 
+D/AndroidRuntime( 2672): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2672): CheckJNI is ON
+D/AndroidRuntime( 2672): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2672): Shutting down VM
+D/AndroidRuntime( 2686): 
+D/AndroidRuntime( 2686): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2686): CheckJNI is ON
+D/AndroidRuntime( 2686): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2686): Shutting down VM
+D/AndroidRuntime( 2701): 
+D/AndroidRuntime( 2701): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2701): CheckJNI is ON
+D/AndroidRuntime( 2701): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2701): Shutting down VM
+D/AndroidRuntime( 2734): 
+D/AndroidRuntime( 2734): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2734): CheckJNI is ON
+D/AndroidRuntime( 2734): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2734): Shutting down VM
+D/AndroidRuntime( 2749): 
+D/AndroidRuntime( 2749): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2749): CheckJNI is ON
+D/AndroidRuntime( 2749): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2749): Shutting down VM
+D/AndroidRuntime( 2768): 
+D/AndroidRuntime( 2768): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2768): CheckJNI is ON
+D/AndroidRuntime( 2768): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2768): Shutting down VM
+D/AndroidRuntime( 2780): 
+D/AndroidRuntime( 2780): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2780): CheckJNI is ON
+D/AndroidRuntime( 2780): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 2780): Shutting down VM
+D/AndroidRuntime( 2799): 
+D/AndroidRuntime( 2799): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2799): CheckJNI is ON
+D/AndroidRuntime( 2799): Calling main entry com.android.commands.settings.SettingsCmd
+D/AndroidRuntime( 2799): Shutting down VM
+D/AndroidRuntime( 2813): 
+D/AndroidRuntime( 2813): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2813): CheckJNI is ON
+D/AndroidRuntime( 2813): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 2813): Shutting down VM
+D/AndroidRuntime( 2828): 
+D/AndroidRuntime( 2828): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2828): CheckJNI is ON
+D/AndroidRuntime( 2828): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 2828): Shutting down VM
+D/AndroidRuntime( 2842): 
+D/AndroidRuntime( 2842): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2842): CheckJNI is ON
+D/AndroidRuntime( 2842): Calling main entry com.android.commands.monkey.Monkey
+I/ActivityManager( 1483): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 0 on display 0
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d44cc7c VFED..C. .F....ID 51,4-95,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d44cc7c VFED..C. .F....ID 51,4-95,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{2dee276f VFED..C. .F....ID 7,4-51,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{275fcb8b VFED..C. .F....ID 73,267-248,442}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{3e8e3081 VFED..C. .F....ID 114,451-205,540}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{38fd9567 VFED..C. .F....ID 14,548-305,600}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{2dee276f VFED..C. .F....ID 7,4-51,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d44cc7c VFED..C. .F....ID 51,4-95,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{810905 VFED..C. .F....ID 211,8-305,45}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Dial{3877c7ca VFED.... .F....ID 32,462-288,520}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d008c58 VFED..C. .F....ID 32,536-288,608}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{180ec1b1 VFED..C. .F....ID 100,395-151,446}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d44cc7c VFED..C. .F....ID 51,4-95,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{2dee276f VFED..C. .F....ID 7,4-51,48}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{275fcb8b VFED..C. .F....ID 73,267-248,442}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{3a182526 VFED..C. .F....ID 214,451-305,540}
+D/InputEventConsistencyVerifier( 2534):   in io.github.pacifaist.noadsflashlight.Btn{d44cc7c VFED..C. .F....ID 51,4-95,48}
+I/AndroidRuntime( 2842): VM exiting with result code 0.

@@ -1,0 +1,98 @@
+12-30 17:16:00.353  1770  1909 I PackageManager.DexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ==/base.apk pkg=io.github.pacifaist.noadsflashlight isa=x86 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ==/oat classLoaderContext=PCL[]
+12-30 17:16:00.359  1787  1787 V installd: DexInv: --- BEGIN '/data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ==/base.apk' ---
+12-30 17:16:00.573  3116  3116 W dex2oat : /apex/com.android.runtime/bin/dex2oat --zip-fd=8 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=10 --oat-fd=9 --oat-location=/data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.runtime/javalib/core-oj.jar:/apex/com.android.runtime/javalib/core-libart.jar:/apex/com.android.runtime/javalib/okhttp.jar:/apex/com.android.runtime/javalib/bouncycastle.jar:/apex/com.android.runtime/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/android.test.base.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --swap-fd=11 --app-image-fd=12 --image-format=lz4 --classpath-dir=/data/app/io.github.paci
+12-30 17:16:00.574  3116  3116 I dex2oat : /apex/com.android.runtime/bin/dex2oat --input-vdex-fd=-1 --output-vdex-fd=10 --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ== --class-loader-context=PCL[] --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+12-30 17:16:01.129  1787  1787 V installd: DexInv: --- END '/data/app/io.github.pacifaist.noadsflashlight-lE4Kldew8PHP1YMAvEsLXQ==/base.apk' (success) ---
+12-30 17:16:01.240  1770  2794 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-30 17:16:01.299  1770  1897 I ActivityManager: Start proc 3275:io.github.pacifaist.noadsflashlight/u0a116 for activity {io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main}
+12-30 17:16:01.355  3275  3275 W noadsflashligh: Unexpected CPU variant for X86 using defaults: x86
+12-30 17:16:02.022  1770  1894 I ActivityTaskManager: Displayed io.github.pacifaist.noadsflashlight/.Main: +737ms
+12-30 17:16:02.241  1770  1789 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-30 17:16:02.242  1770  1895 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-30 17:16:02.242  1770  1895 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:io.github.pacifaist.noadsflashlight flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-30 17:16:05.071  3416  3416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:05.079  3416  3416 I AndroidRuntime: Using default boot image
+12-30 17:16:05.079  3416  3416 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:05.124  3416  3416 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:05.135  3416  3416 D AndroidRuntime: Shutting down VM
+12-30 17:16:05.137  3416  3428 I AndroidRuntime: NOTE: attach of thread 'Binder:3416_2' failed
+12-30 17:16:06.453  3444  3444 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:06.461  3444  3444 I AndroidRuntime: Using default boot image
+12-30 17:16:06.464  3444  3444 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:06.507  3444  3444 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:07.541  3444  3444 D AndroidRuntime: Shutting down VM
+12-30 17:16:07.608  3466  3466 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:07.609  3466  3466 I AndroidRuntime: Using default boot image
+12-30 17:16:07.609  3466  3466 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:07.645  3466  3466 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:07.648  3466  3466 D AndroidRuntime: Shutting down VM
+12-30 17:16:07.650  3466  3477 I AndroidRuntime: NOTE: attach of thread 'Binder:3466_2' failed
+12-30 17:16:07.762  3275  3301 I chatty  : uid=10116(io.github.pacifaist.noadsflashlight) RenderThread identical 4 lines
+12-30 17:16:09.325  3492  3492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:09.326  3492  3492 I AndroidRuntime: Using default boot image
+12-30 17:16:09.344  3492  3492 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:09.379  3492  3492 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:09.383  3492  3492 D AndroidRuntime: Shutting down VM
+12-30 17:16:10.457  3506  3506 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:10.458  3506  3506 I AndroidRuntime: Using default boot image
+12-30 17:16:10.458  3506  3506 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:10.493  3506  3506 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:11.510  3506  3506 D AndroidRuntime: Shutting down VM
+12-30 17:16:11.572  3524  3524 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:11.573  3524  3524 I AndroidRuntime: Using default boot image
+12-30 17:16:11.574  3524  3524 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:11.607  3524  3524 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:11.610  3524  3524 D AndroidRuntime: Shutting down VM
+12-30 17:16:11.694  3275  3301 I chatty  : uid=10116(io.github.pacifaist.noadsflashlight) RenderThread identical 3 lines
+12-30 17:16:13.287  3546  3546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:13.289  3546  3546 I AndroidRuntime: Using default boot image
+12-30 17:16:13.289  3546  3546 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:13.324  3546  3546 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:13.329  3546  3546 D AndroidRuntime: Shutting down VM
+12-30 17:16:14.397  3560  3560 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:14.399  3560  3560 I AndroidRuntime: Using default boot image
+12-30 17:16:14.399  3560  3560 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:14.435  3560  3560 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:15.452  3560  3560 D AndroidRuntime: Shutting down VM
+12-30 17:16:15.515  3577  3577 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:15.517  3577  3577 I AndroidRuntime: Using default boot image
+12-30 17:16:15.517  3577  3577 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:15.551  3577  3577 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:15.555  3577  3577 D AndroidRuntime: Shutting down VM
+12-30 17:16:17.334  3611  3611 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:17.336  3611  3611 I AndroidRuntime: Using default boot image
+12-30 17:16:17.336  3611  3611 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:17.372  3611  3611 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:18.391  3611  3611 D AndroidRuntime: Shutting down VM
+12-30 17:16:18.463  3628  3628 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:18.464  3628  3628 I AndroidRuntime: Using default boot image
+12-30 17:16:18.464  3628  3628 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:18.502  3628  3628 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:18.507  3628  3628 D AndroidRuntime: Shutting down VM
+12-30 17:16:20.197  3650  3650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:20.199  3650  3650 I AndroidRuntime: Using default boot image
+12-30 17:16:20.220  3650  3650 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:20.266  3650  3650 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:20.277  3650  3650 D AndroidRuntime: Shutting down VM
+12-30 17:16:20.288  1770  2327 E InputDispatcher: Window handle Window{7e63547 u0 io.github.pacifaist.noadsflashlight/io.github.pacifaist.noadsflashlight.Main} has no registered input channel
+12-30 17:16:26.541  3725  3725 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:26.549  3725  3725 I AndroidRuntime: Using default boot image
+12-30 17:16:26.549  3725  3725 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:26.587  3725  3725 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:16:27.606  3725  3725 D AndroidRuntime: Shutting down VM
+12-30 17:16:27.680  3741  3741 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:27.682  3741  3741 I AndroidRuntime: Using default boot image
+12-30 17:16:27.682  3741  3741 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:27.718  3741  3741 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:16:27.723  3741  3741 D AndroidRuntime: Shutting down VM
+12-30 17:16:29.279  3753  3753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:16:29.280  3753  3753 I AndroidRuntime: Using default boot image
+12-30 17:16:29.280  3753  3753 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:16:29.316  3753  3753 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-30 17:16:29.317  3753  3753 W Monkey  : args: [-p, io.github.pacifaist.noadsflashlight, --throttle, 40, --pct-syskeys, 0, --ignore-security-exceptions, 500]
+12-30 17:16:29.317  3753  3753 W Monkey  :  arg: "io.github.pacifaist.noadsflashlight"
+12-30 17:16:29.317  3753  3753 W Monkey  : data="io.github.pacifaist.noadsflashlight"
+12-30 17:16:29.332  1770  3225 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-30 17:16:29.676  3275  3301 I chatty  : uid=10116(io.github.pacifaist.noadsflashlight) RenderThread identical 5 lines
+12-30 17:16:29.952  1770  2671 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=io.github.pacifaist.noadsflashlight/.Main} from uid 2000
+12-30 17:16:33.510  3753  3753 I AndroidRuntime: VM exiting with result code 0.
